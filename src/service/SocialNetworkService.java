@@ -11,13 +11,33 @@ import util.paging.Pageable;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 import repository.FriendshipPagingRepository;
+import domain.CererePrietenie;
+import domain.FriendRequestStatus;
+import repository.CererePrietenieDbRepository;
+import utils.observer.Observable;
+import utils.observer.Observer;
+import java.time.LocalDateTime;
+import java.util.Objects;
 /**Application use cases and graph algorithms for the social network. */
-public class SocialNetworkService {
+public class SocialNetworkService implements Observable{
     private final Repository<Long,User> users;
     private final Repository<Tuple<Long,Long>,Friendship> friendships;
-    public SocialNetworkService(Repository<Long,User> users,Repository<Tuple<Long,Long>,Friendship> friendships){
+    private final CererePrietenieDbRepository requests;
+    private final List<Observer> observers = new ArrayList<>();
+
+    /**
+     * Creates the social network service.
+     */
+    public SocialNetworkService(Repository<Long,User> users,Repository<Tuple<Long,Long>,Friendship> friendships, CererePrietenieDbRepository requests){
         this.users=users;
         this.friendships=friendships;
+        this.requests=requests;
+    }
+    /**
+     * Creates the legacy service without friend requests.
+     */
+    public SocialNetworkService(Repository<Long,User> users,Repository<Tuple<Long,Long>,Friendship> friendships){
+        this(users,friendships,null);
     }
 
     /**
@@ -35,7 +55,9 @@ public class SocialNetworkService {
         }
         long newId=maxId+1;*/
         User newUser=new User(null,firstName,lastName);
-        return users.save(newUser);
+        User savedUser=users.save(newUser);
+        notifyObservers();
+        return savedUser;
     }
     public void updateUser(long id,String firstName,String lastName){
         User user=new User(id,firstName,lastName);
@@ -43,6 +65,7 @@ public class SocialNetworkService {
         if(result!=null){
             throw new ServiceException("User "+id+" does not exist.");
         }
+        notifyObservers();
     }
     public void removeUser(long id){
         checkUser(id);
@@ -50,6 +73,7 @@ public class SocialNetworkService {
         //Delete only after collecting the IDs.
         toDelete.forEach(friendships::delete);
         users.delete(id);
+        notifyObservers();
     }
     public Collection<User> getUsers(){return users.findAll();}
     public Collection<Friendship> getFriendships(){return friendships.findAll();}
@@ -64,6 +88,7 @@ public class SocialNetworkService {
             throw new ServiceException("Friendship already exists");
         }
         friendships.save(new Friendship(a,b));
+        notifyObservers();
     }
     public void removeFriendship(long a,long b){
         checkUser(a); checkUser(b);
@@ -72,6 +97,7 @@ public class SocialNetworkService {
             throw new ServiceException("Friendship does not exists.");
         }
         friendships.delete(id);
+        notifyObservers();
     }
     private Map<Long,Set<Long>> graph(){
         /*Map<Long, Set<Long>> graph=new LinkedHashMap<>();
@@ -293,5 +319,89 @@ public class SocialNetworkService {
         }
         FriendshipPagingRepository pagingRepository=(FriendshipPagingRepository) friendships;
         return pagingRepository.findFriendsOnPage(userId,pageable);
+    }
+    /**Registers a service observer.*/
+    @Override
+    public void addObserver(Observer observer){
+        observers.add(observer);
+    }
+    /**Removes a service observer.*/
+    @Override
+    public void removeObserver(Observer observer){
+        observers.remove(observer);
+    }
+    /**Notifies observers after a successful datachange.*/
+    @Override
+    public void notifyObservers(){
+        for(Observer observer : List.copyOf(observers)){
+            observer.update();
+        }
+    }
+    /**
+     * Sends a friend request between two distinct users.
+     *
+     * @param fromId sender identifier
+     * @param toId recipient identifier
+     * @return the persisted friend request
+     */
+    public CererePrietenie sendFriendRequest(Long fromId,Long toId){
+        if(fromId==null || toId==null){
+            throw new IllegalArgumentException("User IDs cannot be null.");
+        }
+        if(Objects.equals(fromId,toId)){
+            throw new IllegalArgumentException("You cannot send a request to yourself.");
+        }
+        if (users.findOne(fromId).isEmpty() || users.findOne(toId).isEmpty()) {
+            throw new IllegalArgumentException("User does not exist.");
+        }
+        Tuple<Long,Long> friendshipId=new Tuple<>(Math.min(fromId,toId),Math.max(fromId,toId));
+        if(friendships.findOne(friendshipId).isPresent()){
+            throw new IllegalArgumentException("These users are already friends.");
+        }
+        if(requests.existsPending(fromId,toId)){
+            throw new IllegalArgumentException("A pending request already exists "+"between these users.");
+        }
+        CererePrietenie request=new CererePrietenie(null, fromId, toId, FriendRequestStatus.PENDING, LocalDateTime.now());
+        CererePrietenie savedRequest = requests.save(request);
+        notifyObservers();
+        return savedRequest;
+    }
+    /**
+     * Returns the requests received by the specified user.
+     *
+     * @param userId recipient identifier
+     * @return received friend request
+     */
+    public List<CererePrietenie> getReceivedRequest(Long userId){
+        if(userId==null){
+            throw new IllegalArgumentException("User ID cannot be null.");
+        }
+        return requests.findRecieved(userId);
+    }
+    /**
+     * Approves or rejects a pending friend request.
+     *
+     * @param requestId request identifier
+     * @param currentUserId identifier of the responfing user
+     * @param status new request status
+     */
+    public void respondToRequest(Long requestId,Long currentUserId,FriendRequestStatus status){
+        if(requestId==null || currentUserId==null){
+            throw new IllegalArgumentException("Invalid request or user ID.");
+        }
+        CererePrietenie request=requests.findOne(requestId).orElseThrow(()->new IllegalArgumentException(
+                "Friend request does not exists."
+        ));
+        if(!Objects.equals(request.getTo(),currentUserId)){
+            throw new IllegalArgumentException("Only the recipient can respond.");
+        }
+        if(request.getStatus()!=FriendRequestStatus.PENDING){
+            throw new IllegalArgumentException("This request has already been answered.");
+        }
+        if(status!=FriendRequestStatus.APPROVED && status!=FriendRequestStatus.REJECTED){
+            throw new IllegalArgumentException("Invalid response status.");
+        }
+        requests.resolvedRequest(requestId,currentUserId,status);
+        notifyObservers();
     }
 }

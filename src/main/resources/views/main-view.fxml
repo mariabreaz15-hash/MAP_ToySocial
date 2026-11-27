@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.MainController"
+            prefWidth="1050"
+            prefHeight="650">
+    <padding>
+        <Insets top="15" bottom="15"
+                left="15" right="15"/>
+    </padding>
+    <center>
+        <HBox spacing="20">
+            <VBox spacing="10" HBox.hgrow="ALWAYS">
+                <Label text="Users"
+                       style="-fx-font-size: 20px;"/>
+                <TableView fx:id="usersTable"
+                           VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="userIdColumn"
+                                     text="ID"
+                                     prefWidth="60"/>
+                        <TableColumn fx:id="firstNameColumn"
+                                     text="First name"
+                                     prefWidth="150"/>
+                        <TableColumn fx:id="lastNameColumn"
+                                     text="Last name"
+                                     prefWidth="150"/>
+                    </columns>
+                </TableView>
+                <HBox spacing="10"
+                      alignment="CENTER">
+                    <Button fx:id="previousUsersButton"
+                            text="Previous"
+                            onAction="#previousUsersPage"/>
+                    <Label fx:id="usersPageLabel"/>
+                    <Button fx:id="nextUsersButton"
+                            text="Next"
+                            onAction="#nextUsersPage"/>
+                </HBox>
+                <HBox spacing="10">
+                    <Button text="Add user"
+                            onAction="#handleAddUser"/>
+                    <Button text="Edit user"
+                            onAction="#handleEditUser"/>
+                    <Button text="Delete user"
+                            onAction="#handleDeleteUser"/>
+                </HBox>
+                <Button text="Send friend request"
+                        onAction="#handleSendRequest"/>
+            </VBox>
+            <Separator orientation="VERTICAL"/>
+            <VBox spacing="10" HBox.hgrow="ALWAYS">
+                <Label fx:id="currentUserLabel"
+                       text="Select a user"
+                       style="-fx-font-size: 18px;"/>
+                <Label text="Friends"/>
+                <TableView fx:id="friendsTable"
+                           prefHeight="200"
+                           VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="friendIdColumn"
+                                     text="ID"
+                                     prefWidth="60"/>
+                        <TableColumn fx:id="friendNameColumn"
+                                     text="Name"
+                                     prefWidth="250"/>
+                    </columns>
+                </TableView>
+                <HBox spacing="10"
+                      alignment="CENTER">
+                    <Button fx:id="previousFriendsButton"
+                            text="Previous"
+                            onAction="#previousFriendsPage"/>
+                    <Label fx:id="friendsPageLabel"/>
+                    <Button fx:id="nextFriendsButton"
+                            text="Next"
+                            onAction="#nextFriendsPage"/>
+                </HBox>
+                <Label text="Recieved friend requests"/>
+                <TableView fx:id="requestsTable"
+                           prefHeight="220"
+                           VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="requestFromColumn"
+                                     text="From ID"
+                                     prefWidth="80"/>
+                        <TableColumn fx:id="requestStatusColumn"
+                                     text="Status"
+                                     prefWidth="110"/>
+                        <TableColumn fx:id="requestDateColumn"
+                                     text="Date"
+                                     prefWidth="200"/>
+                    </columns>
+                </TableView>
+                <HBox spacing="10">
+                    <Button text="Approve"
+                            onAction="#handleApprove"/>
+                    <Button text="Reject"
+                            onAction="#handleReject"/>
+                </HBox>
+            </VBox>
+        </HBox>
+    </center>
+</BorderPane>

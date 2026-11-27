@@ -18,7 +18,7 @@ public final class CriteriiUtilizator {
      * Creates a predicate for a given first name.
      *
      * @param firstName the first name to search for
-     * @returnn a predicate matching the last name
+     * @return a predicate matching the last name
      */
     public static Predicate<User> prenume(String firstName){
         return user->user.getFirstName().equalsIgnoreCase(firstName);

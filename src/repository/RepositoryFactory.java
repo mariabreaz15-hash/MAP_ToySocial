@@ -137,5 +137,15 @@ public class RepositoryFactory {
     public boolean isDatabaseMode() {
         return repositoryType == RepositoryType.DATABASE;
     }
-
+    /**
+     * Creates the database repository for friend requests.
+     *
+     * @return the friend request repository
+     */
+    public CererePrietenieDbRepository createCererePrietenieRepository(){
+        if(repositoryType != RepositoryType.DATABASE){
+            throw new IllegalStateException("Friend requests require DATABASE mode.");
+        }
+        return new CererePrietenieDbRepository(getRequiredProperty("db.url"),getRequiredProperty("db.user"),properties.getProperty("db.password",""));
+    }
 }

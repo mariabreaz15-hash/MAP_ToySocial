@@ -56,7 +56,7 @@ ConsoleUI - gestioneaza interactiunea cu utilizatorul prin intermediul consolei
 Pachetul exceptions
 ValidationException,RepositoryException,ServiceException.
 
-Main - incarca configruatia, compune validatorii, creeaza repository-urile si porneste aplicatia.
+app.Main - incarca configruatia, compune validatorii, creeaza repository-urile si porneste aplicatia.
 
 
 4.REPOSITORY GENERIC, OPTIONAL SI PREDICATE
@@ -165,9 +165,9 @@ Aplicatia a indetificat inregistrarea invalida si a semnalat eroarea, fara sa o 
 
 11. RULAREA APLICATIEI
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
-Aplicatia poate fi rulata in IntelliJ IDEA, prin executarea metodei main() din clasa Main. Caile relative sunt interpretate in raport cu directorul de lucru al aplicatiei, care trebuie configurat corespunzator in IntelliJ IDEA.
+Aplicatia poate fi rulata in IntelliJ IDEA, prin executarea metodei main() din clasa app.Main. Caile relative sunt interpretate in raport cu directorul de lucru al aplicatiei, care trebuie configurat corespunzator in IntelliJ IDEA.
 a)Se deschide proiectul in IntelliJ IDEA. Se configureaza tipul de repository dorit prin proprietatea repository.type.
-b)Se deschide clasa Main.java si se executa metoda main(), folosind optiunea Run 'Main.main()'.
+b)Se deschide clasa app.Main.java si se executa metoda main(), folosind optiunea Run 'app.Main.main()'.
 
 11.1 Rularea cu MEMORY
 repository.type=MEMORY

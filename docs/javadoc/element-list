@@ -1,8 +1,11 @@
-unnamed package
+module:toysocial
+app
+controller
 domain
 exceptions
 repository
 service
 ui
 util.paging
+utils.observer
 validation

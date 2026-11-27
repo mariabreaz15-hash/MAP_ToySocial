@@ -1,4 +1,5 @@
-import repository.UserFileRepository;
+package app;
+
 import service.SocialNetworkService;
 import ui.ConsoleUI;
 import validation.UserValidator;
