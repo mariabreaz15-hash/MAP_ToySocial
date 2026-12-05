@@ -8,6 +8,10 @@ repositories{
 }
 dependencies{
     implementation("org.postgresql:postgresql:42.7.7")
+    testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
+    testImplementation("org.mockito:mockito-core:5.14.2")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.14.2")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 javafx{
     version="21.0.2"
@@ -22,9 +26,27 @@ sourceSets{
         java{
             setSrcDirs(listOf("src"))
             exclude("main/**")
+            exclude("test/**")
         }
         resources{
             setSrcDirs(listOf("src/main/resources"))
         }
+    }
+    test{
+        java{
+            setSrcDirs(listOf("src/test/java"))
+        }
+    }
+}
+tasks.test{
+    useJUnitPlatform()
+}
+tasks.javadoc{
+    setDestinationDir(file("docs/javadoc"))
+    options.encoding = "UTF-8"
+    options.memberLevel=org.gradle.external.javadoc.JavadocMemberLevel.PRIVATE
+    (options as org.gradle.external.javadoc.StandardJavadocDocletOptions).apply{
+        addStringOption("-show-packages","all")
+        addStringOption("-show-module-contents","all");
     }
 }

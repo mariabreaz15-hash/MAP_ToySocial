@@ -13,7 +13,6 @@ import java.util.stream.Collectors;
 import repository.FriendshipPagingRepository;
 import domain.CererePrietenie;
 import domain.FriendRequestStatus;
-import repository.CererePrietenieDbRepository;
 import utils.observer.Observable;
 import utils.observer.Observer;
 import java.time.LocalDateTime;
@@ -22,16 +21,16 @@ import java.util.Objects;
 public class SocialNetworkService implements Observable{
     private final Repository<Long,User> users;
     private final Repository<Tuple<Long,Long>,Friendship> friendships;
-    private final CererePrietenieDbRepository requests;
+    private final CererePrietenieService cererePrietenieService;
     private final List<Observer> observers = new ArrayList<>();
 
     /**
      * Creates the social network service.
      */
-    public SocialNetworkService(Repository<Long,User> users,Repository<Tuple<Long,Long>,Friendship> friendships, CererePrietenieDbRepository requests){
+    public SocialNetworkService(Repository<Long,User> users,Repository<Tuple<Long,Long>,Friendship> friendships, CererePrietenieService cererePrietenieService){
         this.users=users;
         this.friendships=friendships;
-        this.requests=requests;
+        this.cererePrietenieService=cererePrietenieService;
     }
     /**
      * Creates the legacy service without friend requests.
@@ -338,70 +337,47 @@ public class SocialNetworkService implements Observable{
         }
     }
     /**
-     * Sends a friend request between two distinct users.
+     * Sends a friend request and notifies the observers.
      *
      * @param fromId sender identifier
      * @param toId recipient identifier
      * @return the persisted friend request
      */
     public CererePrietenie sendFriendRequest(Long fromId,Long toId){
-        if(fromId==null || toId==null){
-            throw new IllegalArgumentException("User IDs cannot be null.");
-        }
-        if(Objects.equals(fromId,toId)){
-            throw new IllegalArgumentException("You cannot send a request to yourself.");
-        }
-        if (users.findOne(fromId).isEmpty() || users.findOne(toId).isEmpty()) {
-            throw new IllegalArgumentException("User does not exist.");
-        }
-        Tuple<Long,Long> friendshipId=new Tuple<>(Math.min(fromId,toId),Math.max(fromId,toId));
-        if(friendships.findOne(friendshipId).isPresent()){
-            throw new IllegalArgumentException("These users are already friends.");
-        }
-        if(requests.existsPending(fromId,toId)){
-            throw new IllegalArgumentException("A pending request already exists "+"between these users.");
-        }
-        CererePrietenie request=new CererePrietenie(null, fromId, toId, FriendRequestStatus.PENDING, LocalDateTime.now());
-        CererePrietenie savedRequest = requests.save(request);
+        CererePrietenie savedRequest = requireFriendRequestService().sendFriendRequest(fromId,toId);
         notifyObservers();
         return savedRequest;
     }
     /**
-     * Returns the requests received by the specified user.
+     * Returns the requests received by a user.
      *
      * @param userId recipient identifier
      * @return received friend request
      */
     public List<CererePrietenie> getReceivedRequest(Long userId){
-        if(userId==null){
-            throw new IllegalArgumentException("User ID cannot be null.");
-        }
-        return requests.findRecieved(userId);
+        return requireFriendRequestService().getReceivedRequest(userId);
     }
     /**
-     * Approves or rejects a pending friend request.
+     * Respond to a friend request and notifies the observers.
      *
      * @param requestId request identifier
-     * @param currentUserId identifier of the responfing user
+     * @param currentUserId identifier of the responding user
      * @param status new request status
      */
     public void respondToRequest(Long requestId,Long currentUserId,FriendRequestStatus status){
-        if(requestId==null || currentUserId==null){
-            throw new IllegalArgumentException("Invalid request or user ID.");
-        }
-        CererePrietenie request=requests.findOne(requestId).orElseThrow(()->new IllegalArgumentException(
-                "Friend request does not exists."
-        ));
-        if(!Objects.equals(request.getTo(),currentUserId)){
-            throw new IllegalArgumentException("Only the recipient can respond.");
-        }
-        if(request.getStatus()!=FriendRequestStatus.PENDING){
-            throw new IllegalArgumentException("This request has already been answered.");
-        }
-        if(status!=FriendRequestStatus.APPROVED && status!=FriendRequestStatus.REJECTED){
-            throw new IllegalArgumentException("Invalid response status.");
-        }
-        requests.resolvedRequest(requestId,currentUserId,status);
+        requireFriendRequestService().respondToRequest(requestId,currentUserId,status);
         notifyObservers();
+    }
+    /**
+     * Returns the configured friend request service.
+     *
+     * @return the friend request service
+     * @throws IllegalArgumentException if it is not configured
+     */
+    private CererePrietenieService requireFriendRequestService(){
+        if(cererePrietenieService==null){
+            throw new IllegalArgumentException("Friend request service is not configured.");
+        }
+        return cererePrietenieService;
     }
 }

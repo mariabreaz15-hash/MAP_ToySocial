@@ -19,12 +19,13 @@ import javafx.scene.control.*;
 import javafx.stage.Modality;
 import javafx.stage.Stage;
 import java.io.IOException;
-
+import service.RaportService;
 /**
  * Controls the main social network window.
  */
 public class MainController implements Observer{
     private SocialNetworkService service;
+    private RaportService raportService;
     private int pageSize;
     private int usersPageNumber=0;
     private int friendsPageNumber=0;
@@ -362,6 +363,48 @@ public class MainController implements Observer{
             );
         } catch (ValidationException | RepositoryException | IllegalArgumentException e) {
             MessageAlert.showErrorMessage(e.getMessage());
+        }
+    }
+    /**
+     * Sets the report service.
+     *
+     * @param raportService the report service
+     */
+    public void setRaportService(RaportService raportService){
+        this.raportService=raportService;
+    }
+    /**
+     * Opens the reports window for the selected user.
+     */
+    @FXML
+    private void handleReports(){
+        User selectedUser=usersTable.getSelectionModel()
+                .getSelectedItem();
+        if(selectedUser==null){
+            MessageAlert.showErrorMessage("Please select a user first.");
+            return;
+        }
+        try{
+            FXMLLoader loader=new FXMLLoader(getClass().getResource(
+                    "/views/raport-view.fxml"
+            ));
+            Parent root=loader.load();
+            RaportController controller=loader.getController();
+            controller.setService(raportService,
+                    selectedUser);
+            Stage stage=new Stage();
+            stage.setTitle("Social Network Reports");
+            stage.initOwner(usersTable.getScene().getWindow());
+            stage.initModality(Modality.WINDOW_MODAL);
+            stage.setScene(new Scene(root));
+            stage.setAlwaysOnTop(true);
+            stage.setOnShown(event->{
+                stage.toFront();
+                stage.requestFocus();
+            });
+            stage.showAndWait();
+        }catch(IOException e){
+            MessageAlert.showErrorMessage("Could not open reports: "+e.getMessage());
         }
     }
 }

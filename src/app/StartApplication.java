@@ -19,6 +19,8 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import java.io.IOException;
+import service.RaportService;
+import service.CererePrietenieService;
 /**
  * JavaFX entry point for the social network application.
  */
@@ -44,11 +46,14 @@ public class StartApplication extends Application{
             Repository<Long, User> users = factory.createUtilizatorRepository(userValidator);
             Repository<Tuple<Long, Long>, Friendship> friendships = factory.createPrietenieRepository(new FriendshipValidator(users));
             CererePrietenieDbRepository requests = factory.createCererePrietenieRepository();
-            SocialNetworkService service = new SocialNetworkService(users, friendships, requests);
+            CererePrietenieService cererePrietenieService=new CererePrietenieService(users,friendships,requests);
+            SocialNetworkService service = new SocialNetworkService(users, friendships, cererePrietenieService);
+            RaportService raportService=new RaportService(users, friendships,requests);
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/views/main-view.fxml"));
             Parent root = loader.load();
             controller = loader.getController();
             controller.setService(service, factory.getPageSize());
+            controller.setRaportService(raportService);
             primaryStage.setTitle("Toy Social Network");
             primaryStage.setScene(new Scene(root, 1050, 650));
             primaryStage.setWidth(1050);

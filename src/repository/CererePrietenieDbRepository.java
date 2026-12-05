@@ -11,7 +11,7 @@ import java.util.Optional;
 /**
  * JDBC repository for persistent friend requests.
  */
-public class CererePrietenieDbRepository implements Repository<Long,CererePrietenie>{
+public class CererePrietenieDbRepository implements CererePrietenieRepository{
     private final String url;
     private final String username;
     private final String password;
@@ -161,7 +161,8 @@ public class CererePrietenieDbRepository implements Repository<Long,CererePriete
         }
     }
     /**Returns all requests received by a user*/
-    public List<CererePrietenie> findRecieved(Long userId){
+    @Override
+    public List<CererePrietenie> findReceived(Long userId){
         List<CererePrietenie> requests=new ArrayList<>();
         String sql= """
                 SELECT *
@@ -186,6 +187,7 @@ public class CererePrietenieDbRepository implements Repository<Long,CererePriete
      * Checks wheter two users have a pending request
      * in either direction.
      */
+    @Override
     public boolean existsPending(Long from,Long to){
         String sql= """
                 SELECT 1
@@ -214,6 +216,7 @@ public class CererePrietenieDbRepository implements Repository<Long,CererePriete
      * Resolves a pending request atomically and creates
      * a friendship if the request is approved.
      */
+    @Override
     public void resolvedRequest(Long requestId,Long recipientId, FriendRequestStatus status){
         if(status!=FriendRequestStatus.APPROVED && status != FriendRequestStatus.REJECTED){
             throw new IllegalArgumentException("Invalid response status.");

@@ -49,6 +49,8 @@
                 </HBox>
                 <Button text="Send friend request"
                         onAction="#handleSendRequest"/>
+                <Button text="Reports"
+                        onAction="#handleReports"/>
             </VBox>
             <Separator orientation="VERTICAL"/>
             <VBox spacing="10" HBox.hgrow="ALWAYS">
