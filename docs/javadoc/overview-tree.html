@@ -60,6 +60,7 @@ loadScripts(document, 'script');</script>
 <li><a href="toysocial/service/package-tree.html">service</a>, </li>
 <li><a href="toysocial/ui/package-tree.html">ui</a>, </li>
 <li><a href="toysocial/util/paging/package-tree.html">util.paging</a>, </li>
+<li><a href="toysocial/utils/events/package-tree.html">utils.events</a>, </li>
 <li><a href="toysocial/utils/observer/package-tree.html">utils.observer</a>, </li>
 <li><a href="toysocial/validation/package-tree.html">validation</a></li>
 </ul>
@@ -73,8 +74,10 @@ loadScripts(document, 'script');</script>
 <li class="circle">app.<a href="toysocial/app/StartApplication.html" class="type-name-link" title="class in app">StartApplication</a></li>
 </ul>
 </li>
+<li class="circle">repository.<a href="toysocial/repository/AuthenticationDbRepository.html" class="type-name-link" title="class in repository">AuthenticationDbRepository</a> (implements repository.<a href="toysocial/repository/AuthenticationRepository.html" title="interface in repository">AuthenticationRepository</a>)</li>
+<li class="circle">service.<a href="toysocial/service/AuthenticationService.html" class="type-name-link" title="class in service">AuthenticationService</a></li>
 <li class="circle">repository.<a href="toysocial/repository/CererePrietenieDbRepository.html" class="type-name-link" title="class in repository">CererePrietenieDbRepository</a> (implements repository.<a href="toysocial/repository/CererePrietenieRepository.html" title="interface in repository">CererePrietenieRepository</a>)</li>
-<li class="circle">service.<a href="toysocial/service/CererePrietenieService.html" class="type-name-link" title="class in service">CererePrietenieService</a></li>
+<li class="circle">controller.<a href="toysocial/controller/ChatItem.html" class="type-name-link" title="class in controller">ChatItem</a></li>
 <li class="circle">ui.<a href="toysocial/ui/ConsoleUI.html" class="type-name-link" title="class in ui">ConsoleUI</a></li>
 <li class="circle">service.<a href="toysocial/service/CriteriiUtilizator.html" class="type-name-link" title="class in service">CriteriiUtilizator</a></li>
 <li class="circle">controller.<a href="toysocial/controller/EditUserController.html" class="type-name-link" title="class in controller">EditUserController</a></li>
@@ -82,7 +85,14 @@ loadScripts(document, 'script');</script>
 <ul>
 <li class="circle">domain.<a href="toysocial/domain/CererePrietenie.html" class="type-name-link" title="class in domain">CererePrietenie</a></li>
 <li class="circle">domain.<a href="toysocial/domain/Friendship.html" class="type-name-link" title="class in domain">Friendship</a></li>
+<li class="circle">domain.<a href="toysocial/domain/Message.html" class="type-name-link" title="class in domain">Message</a></li>
 <li class="circle">domain.<a href="toysocial/domain/User.html" class="type-name-link" title="class in domain">User</a></li>
+</ul>
+</li>
+<li class="circle">utils.observer.<a href="toysocial/utils/observer/EventPublisher.html" class="type-name-link" title="class in utils.observer">EventPublisher</a>&lt;E&gt; (implements utils.observer.<a href="toysocial/utils/observer/EventObservable.html" title="interface in utils.observer">EventObservable</a>&lt;E&gt;)
+<ul>
+<li class="circle">service.<a href="toysocial/service/CererePrietenieService.html" class="type-name-link" title="class in service">CererePrietenieService</a></li>
+<li class="circle">service.<a href="toysocial/service/MessageService.html" class="type-name-link" title="class in service">MessageService</a></li>
 </ul>
 </li>
 <li class="circle">validation.<a href="toysocial/validation/FriendshipValidator.html" class="type-name-link" title="class in validation">FriendshipValidator</a> (implements validation.<a href="toysocial/validation/Validator.html" title="interface in validation">Validator</a>&lt;T&gt;)</li>
@@ -98,9 +108,11 @@ loadScripts(document, 'script');</script>
 <li class="circle">repository.<a href="toysocial/repository/UtilizatorInMemoryRepository.html" class="type-name-link" title="class in repository">UtilizatorInMemoryRepository</a></li>
 </ul>
 </li>
+<li class="circle">controller.<a href="toysocial/controller/LoginController.html" class="type-name-link" title="class in controller">LoginController</a></li>
 <li class="circle">app.<a href="toysocial/app/Main.html" class="type-name-link" title="class in app">Main</a></li>
 <li class="circle">controller.<a href="toysocial/controller/MainController.html" class="type-name-link" title="class in controller">MainController</a> (implements utils.observer.<a href="toysocial/utils/observer/Observer.html" title="interface in utils.observer">Observer</a>)</li>
 <li class="circle">controller.<a href="toysocial/controller/MessageAlert.html" class="type-name-link" title="class in controller">MessageAlert</a></li>
+<li class="circle">repository.<a href="toysocial/repository/MessageDbRepository.html" class="type-name-link" title="class in repository">MessageDbRepository</a> (implements repository.<a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a>)</li>
 <li class="circle">util.paging.<a href="toysocial/util/paging/Page.html" class="type-name-link" title="class in util.paging">Page</a>&lt;E&gt;</li>
 <li class="circle">util.paging.<a href="toysocial/util/paging/Pageable.html" class="type-name-link" title="class in util.paging">Pageable</a></li>
 <li class="circle">repository.<a href="toysocial/repository/PrietenieDbRepository.html" class="type-name-link" title="class in repository">PrietenieDbRepository</a> (implements repository.<a href="toysocial/repository/FriendshipPagingRepository.html" title="interface in repository">FriendshipPagingRepository</a>, repository.<a href="toysocial/repository/Repository.html" title="interface in repository">Repository</a>&lt;ID,<wbr>E&gt;)</li>
@@ -124,6 +136,7 @@ loadScripts(document, 'script');</script>
 </ul>
 </li>
 <li class="circle">domain.<a href="toysocial/domain/Tuple.html" class="type-name-link" title="class in domain">Tuple</a>&lt;A,<wbr>B&gt;</li>
+<li class="circle">controller.<a href="toysocial/controller/UserController.html" class="type-name-link" title="class in controller">UserController</a></li>
 <li class="circle">validation.<a href="toysocial/validation/UserValidator.html" class="type-name-link" title="class in validation">UserValidator</a> (implements validation.<a href="toysocial/validation/Validator.html" title="interface in validation">Validator</a>&lt;T&gt;)</li>
 <li class="circle">repository.<a href="toysocial/repository/UtilizatorDbRepository.html" class="type-name-link" title="class in repository">UtilizatorDbRepository</a> (implements repository.<a href="toysocial/repository/PagingRepository.html" title="interface in repository">PagingRepository</a>&lt;ID,<wbr>E&gt;)</li>
 </ul>
@@ -133,7 +146,12 @@ loadScripts(document, 'script');</script>
 <section class="hierarchy">
 <h2 title="Interface Hierarchy">Interface Hierarchy</h2>
 <ul>
+<li class="circle">repository.<a href="toysocial/repository/AuthenticationRepository.html" class="type-name-link" title="interface in repository">AuthenticationRepository</a></li>
+<li class="circle">utils.events.<a href="toysocial/utils/events/Event.html" class="type-name-link" title="interface in utils.events">Event</a></li>
+<li class="circle">utils.observer.<a href="toysocial/utils/observer/EventObservable.html" class="type-name-link" title="interface in utils.observer">EventObservable</a>&lt;E&gt;</li>
+<li class="circle">utils.observer.<a href="toysocial/utils/observer/EventObserver.html" class="type-name-link" title="interface in utils.observer">EventObserver</a>&lt;E&gt;</li>
 <li class="circle">repository.<a href="toysocial/repository/FriendshipPagingRepository.html" class="type-name-link" title="interface in repository">FriendshipPagingRepository</a></li>
+<li class="circle">repository.<a href="toysocial/repository/MessageRepository.html" class="type-name-link" title="interface in repository">MessageRepository</a></li>
 <li class="circle">utils.observer.<a href="toysocial/utils/observer/Observable.html" class="type-name-link" title="interface in utils.observer">Observable</a></li>
 <li class="circle">utils.observer.<a href="toysocial/utils/observer/Observer.html" class="type-name-link" title="interface in utils.observer">Observer</a></li>
 <li class="circle">repository.<a href="toysocial/repository/Repository.html" class="type-name-link" title="interface in repository">Repository</a>&lt;ID,<wbr>E&gt;
@@ -152,6 +170,7 @@ loadScripts(document, 'script');</script>
 <ul>
 <li class="circle">java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Enum.html" class="type-name-link external-link" title="class or interface in java.lang">Enum</a>&lt;E&gt; (implements java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Comparable.html" title="class or interface in java.lang" class="external-link">Comparable</a>&lt;T&gt;, java.lang.constant.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/constant/Constable.html" title="class or interface in java.lang.constant" class="external-link">Constable</a>, java.io.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/Serializable.html" title="class or interface in java.io" class="external-link">Serializable</a>)
 <ul>
+<li class="circle">utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" class="type-name-link" title="enum class in utils.events">FriendRequestEventType</a></li>
 <li class="circle">domain.<a href="toysocial/domain/FriendRequestStatus.html" class="type-name-link" title="enum class in domain">FriendRequestStatus</a></li>
 <li class="circle">repository.<a href="toysocial/repository/RepositoryType.html" class="type-name-link" title="enum class in repository">RepositoryType</a></li>
 </ul>
@@ -167,8 +186,10 @@ loadScripts(document, 'script');</script>
 <ul>
 <li class="circle">java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Record.html" class="type-name-link external-link" title="class or interface in java.lang">Record</a>
 <ul>
+<li class="circle">utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" class="type-name-link" title="class in utils.events">FriendRequestEvent</a> (implements utils.events.<a href="toysocial/utils/events/Event.html" title="interface in utils.events">Event</a>)</li>
 <li class="circle">domain.raport.<a href="toysocial/domain/raport/FriendSuggestion.html" class="type-name-link" title="class in domain.raport">FriendSuggestion</a></li>
 <li class="circle">domain.raport.<a href="toysocial/domain/raport/HistoryEntry.html" class="type-name-link" title="class in domain.raport">HistoryEntry</a></li>
+<li class="circle">utils.events.<a href="toysocial/utils/events/MessageEvent.html" class="type-name-link" title="class in utils.events">MessageEvent</a> (implements utils.events.<a href="toysocial/utils/events/Event.html" title="interface in utils.events">Event</a>)</li>
 <li class="circle">domain.raport.<a href="toysocial/domain/raport/MonthlyFriendshipStat.html" class="type-name-link" title="class in domain.raport">MonthlyFriendshipStat</a></li>
 <li class="circle">domain.raport.<a href="toysocial/domain/raport/RequestStat.html" class="type-name-link" title="class in domain.raport">RequestStat</a></li>
 <li class="circle">domain.raport.<a href="toysocial/domain/raport/StatisticsReport.html" class="type-name-link" title="class in domain.raport">StatisticsReport</a></li>

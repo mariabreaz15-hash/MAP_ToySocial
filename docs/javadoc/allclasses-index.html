@@ -57,21 +57,37 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/AbstractFileRepository.html" title="class in repository">AbstractFileRepository&lt;ID,<wbr>E&gt;</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">&nbsp;</div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/AuthenticationDbRepository.html" title="class in repository">AuthenticationDbRepository</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
+<div class="block">JDBC repository responsible for user authentication.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/repository/AuthenticationRepository.html" title="interface in repository">AuthenticationRepository</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab1">
+<div class="block">Provides access to user authentication data.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/service/AuthenticationService.html" title="class in service">AuthenticationService</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Validates credentials and authenticates users.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Represents a friend request sent between two users.</div>
 </div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></div>
-<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">JDBC repository for persistent friend requests.</div>
 </div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/repository/CererePrietenieRepository.html" title="interface in repository">CererePrietenieRepository</a></div>
-<div class="col-last odd-row-color all-classes-table all-classes-table-tab1">
+<div class="col-first even-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/repository/CererePrietenieRepository.html" title="interface in repository">CererePrietenieRepository</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab1">
 <div class="block">Defines persistence operations specific to friend reuqests.</div>
 </div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/service/CererePrietenieService.html" title="class in service">CererePrietenieService</a></div>
-<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/service/CererePrietenieService.html" title="class in service">CererePrietenieService</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Manages friend requests and their business rules.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Represents a message displayed in the chat interface.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/ui/ConsoleUI.html" title="class in ui">ConsoleUI</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
@@ -86,6 +102,30 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/domain/Entity.html" title="class in domain">Entity&lt;ID&gt;</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Base entity identified by and ID.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/utils/events/Event.html" title="interface in utils.events">Event</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab1">
+<div class="block">Marker interface for typed application events.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/utils/observer/EventObservable.html" title="interface in utils.observer">EventObservable&lt;E&gt;</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab1">
+<div class="block">Publishes typed events to registered observers.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/utils/observer/EventObserver.html" title="interface in utils.observer">EventObserver&lt;E&gt;</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab1">
+<div class="block">Receives events of a specific type.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/utils/observer/EventPublisher.html" title="class in utils.observer">EventPublisher&lt;E&gt;</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Thread-safe implementation of typed event publishing.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab4"><a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab4">
+<div class="block">Describes a change to a friend request.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab3"><a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab3">
+<div class="block">Defines the possible friend request events.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab3"><a href="toysocial/domain/FriendRequestStatus.html" title="enum class in domain">FriendRequestStatus</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab3">
@@ -115,17 +155,42 @@ loadScripts(document, 'script');</script>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Generic in memory repository with injectable validation strategy.</div>
 </div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/app/Main.html" title="class in app">Main</a></div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Controls the login window and opens the user sessions.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/app/Main.html" title="class in app">Main</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Application entry point.</div>
 </div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></div>
-<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Controls the main social network window.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/domain/Message.html" title="class in domain">Message</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Represents a message sent to one or more users.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/controller/MessageAlert.html" title="class in controller">MessageAlert</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Displays application messages using JavaFx alerts.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
+<div class="block">JDBC implementation of message persistence.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab4"><a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab4">
+<div class="block">Event published after a message is persisted.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab1">
+<div class="block">Defines persistence operations for messages.</div>
+</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Implements message validation, persistence
+ and asynchronous sending.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab4"><a href="toysocial/domain/raport/MonthlyFriendshipStat.html" title="class in domain.raport">MonthlyFriendshipStat</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab4">
@@ -205,32 +270,36 @@ loadScripts(document, 'script');</script>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">A user in the social network.</div>
 </div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UserFileRepository.html" title="class in repository">UserFileRepository</a></div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="block">Controls an authenticated user's social network window.</div>
+</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UserFileRepository.html" title="class in repository">UserFileRepository</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">User repository persisted with to a simple id,firstName,lastName CSV file.</div>
 </div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab4"><a href="toysocial/domain/raport/UserStat.html" title="class in domain.raport">UserStat</a></div>
-<div class="col-last odd-row-color all-classes-table all-classes-table-tab4">
+<div class="col-first even-row-color all-classes-table all-classes-table-tab4"><a href="toysocial/domain/raport/UserStat.html" title="class in domain.raport">UserStat</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab4">
 <div class="block">Represents a user and their total number of friends.</div>
 </div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/validation/UserValidator.html" title="class in validation">UserValidator</a></div>
-<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/validation/UserValidator.html" title="class in validation">UserValidator</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Validation strategy for users.</div>
 </div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></div>
-<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Database repository skeleton for users.</div>
 </div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UtilizatorFileRepository.html" title="class in repository">UtilizatorFileRepository</a></div>
-<div class="col-last even-row-color all-classes-table all-classes-table-tab2">
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UtilizatorFileRepository.html" title="class in repository">UtilizatorFileRepository</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">File repository for users.</div>
 </div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UtilizatorInMemoryRepository.html" title="class in repository">UtilizatorInMemoryRepository</a></div>
-<div class="col-last odd-row-color all-classes-table all-classes-table-tab2">&nbsp;</div>
-<div class="col-first even-row-color all-classes-table all-classes-table-tab5"><a href="toysocial/exceptions/ValidationException.html" title="class in exceptions">ValidationException</a></div>
-<div class="col-last even-row-color all-classes-table all-classes-table-tab5">&nbsp;</div>
-<div class="col-first odd-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/validation/Validator.html" title="interface in validation">Validator&lt;T&gt;</a></div>
-<div class="col-last odd-row-color all-classes-table all-classes-table-tab1">
+<div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="toysocial/repository/UtilizatorInMemoryRepository.html" title="class in repository">UtilizatorInMemoryRepository</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab2">&nbsp;</div>
+<div class="col-first odd-row-color all-classes-table all-classes-table-tab5"><a href="toysocial/exceptions/ValidationException.html" title="class in exceptions">ValidationException</a></div>
+<div class="col-last odd-row-color all-classes-table all-classes-table-tab5">&nbsp;</div>
+<div class="col-first even-row-color all-classes-table all-classes-table-tab1"><a href="toysocial/validation/Validator.html" title="interface in validation">Validator&lt;T&gt;</a></div>
+<div class="col-last even-row-color all-classes-table all-classes-table-tab1">
 <div class="block">Validates an entity of type T.</div>
 </div>
 </div>

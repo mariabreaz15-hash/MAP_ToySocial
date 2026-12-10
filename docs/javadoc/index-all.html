@@ -49,7 +49,7 @@ loadScripts(document, 'script');</script>
 <div class="header">
 <h1>Index</h1>
 </div>
-<a href="#I:A">A</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a>
+<a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="constant-values.html">Constant&nbsp;Field&nbsp;Values</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a>
 <h2 class="title" id="I:A">A</h2>
 <dl class="index">
 <dt><a href="toysocial/repository/AbstractFileRepository.html" class="type-name-link" title="class in repository">AbstractFileRepository&lt;ID,<wbr>E&gt;</a> - Class in <a href="toysocial/repository/package-summary.html">repository</a></dt>
@@ -62,6 +62,14 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#addFriendship(long,long)" class="member-name-link">addFriendship(long, long)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/observer/EventObservable.html#addObserver(utils.observer.EventObserver)" class="member-name-link">addObserver(EventObserver&lt;E&gt;)</a> - Method in interface utils.observer.<a href="toysocial/utils/observer/EventObservable.html" title="interface in utils.observer">EventObservable</a></dt>
+<dd>
+<div class="block">Registers an observer.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventPublisher.html#addObserver(utils.observer.EventObserver)" class="member-name-link">addObserver(EventObserver&lt;E&gt;)</a> - Method in class utils.observer.<a href="toysocial/utils/observer/EventPublisher.html" title="class in utils.observer">EventPublisher</a></dt>
+<dd>
+<div class="block">Registers an observer once.</div>
+</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#addObserver(utils.observer.Observer)" class="member-name-link">addObserver(Observer)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>
 <div class="block">Registers a service observer.</div>
@@ -82,6 +90,54 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/FriendRequestStatus.html#APPROVED" class="member-name-link">APPROVED</a> - Enum constant in enum class domain.<a href="toysocial/domain/FriendRequestStatus.html" title="enum class in domain">FriendRequestStatus</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html#APPROVED" class="member-name-link">APPROVED</a> - Enum constant in enum class utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html#areFriends(java.lang.Long,java.lang.Long)" class="member-name-link">areFriends(Long, Long)</a> - Method in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Checks whether two users are friends.</div>
+</dd>
+<dt><a href="toysocial/repository/AuthenticationDbRepository.html#authenticate(java.lang.String,java.lang.String)" class="member-name-link">authenticate(String, String)</a> - Method in class repository.<a href="toysocial/repository/AuthenticationDbRepository.html" title="class in repository">AuthenticationDbRepository</a></dt>
+<dd>
+<div class="block">Searches for a user using the supplied credentials.</div>
+</dd>
+<dt><a href="toysocial/repository/AuthenticationRepository.html#authenticate(java.lang.String,java.lang.String)" class="member-name-link">authenticate(String, String)</a> - Method in interface repository.<a href="toysocial/repository/AuthenticationRepository.html" title="interface in repository">AuthenticationRepository</a></dt>
+<dd>
+<div class="block">Finds a user with the specified credentials.</div>
+</dd>
+<dt><a href="toysocial/repository/AuthenticationDbRepository.html" class="type-name-link" title="class in repository">AuthenticationDbRepository</a> - Class in <a href="toysocial/repository/package-summary.html">repository</a></dt>
+<dd>
+<div class="block">JDBC repository responsible for user authentication.</div>
+</dd>
+<dt><a href="toysocial/repository/AuthenticationDbRepository.html#%3Cinit%3E(java.lang.String,java.lang.String,java.lang.String)" class="member-name-link">AuthenticationDbRepository(String, String, String)</a> - Constructor for class repository.<a href="toysocial/repository/AuthenticationDbRepository.html" title="class in repository">AuthenticationDbRepository</a></dt>
+<dd>
+<div class="block">Creates the authentication repository.</div>
+</dd>
+<dt><a href="toysocial/repository/AuthenticationRepository.html" class="type-name-link" title="interface in repository">AuthenticationRepository</a> - Interface in <a href="toysocial/repository/package-summary.html">repository</a></dt>
+<dd>
+<div class="block">Provides access to user authentication data.</div>
+</dd>
+<dt><a href="toysocial/controller/LoginController.html#authenticationService" class="member-name-link">authenticationService</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/service/AuthenticationService.html" class="type-name-link" title="class in service">AuthenticationService</a> - Class in <a href="toysocial/service/package-summary.html">service</a></dt>
+<dd>
+<div class="block">Validates credentials and authenticates users.</div>
+</dd>
+<dt><a href="toysocial/service/AuthenticationService.html#%3Cinit%3E(repository.AuthenticationRepository)" class="member-name-link">AuthenticationService(AuthenticationRepository)</a> - Constructor for class service.<a href="toysocial/service/AuthenticationService.html" title="class in service">AuthenticationService</a></dt>
+<dd>
+<div class="block">Creates the authentication service.</div>
+</dd>
+</dl>
+<h2 class="title" id="I:B">B</h2>
+<dl class="index">
+<dt><a href="toysocial/repository/MessageDbRepository.html#BASE_QUERY" class="member-name-link">BASE_QUERY</a> - Static variable in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Base query containing message, sender, recipient
+ and original message information.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#belongsToConversation(domain.Message)" class="member-name-link">belongsToConversation(Message)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Checks whether a message belongs to the open conversation.</div>
+</dd>
 </dl>
 <h2 class="title" id="I:C">C</h2>
 <dl class="index">
@@ -119,6 +175,20 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates the friend request service.</div>
 </dd>
+<dt><a href="toysocial/controller/ChatItem.html" class="type-name-link" title="class in controller">ChatItem</a> - Class in <a href="toysocial/controller/package-summary.html">controller</a></dt>
+<dd>
+<div class="block">Represents a message displayed in the chat interface.</div>
+</dd>
+<dt><a href="toysocial/controller/ChatItem.html#%3Cinit%3E(domain.Message,java.lang.String)" class="member-name-link">ChatItem(Message, String)</a> - Constructor for class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
+<dd>
+<div class="block">Creates a graphical chat item.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#chatLabel" class="member-name-link">chatLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#chatList" class="member-name-link">chatList</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#chatModel" class="member-name-link">chatModel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#checkUser(long)" class="member-name-link">checkUser(long)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#collectComponents(java.util.Map,java.util.Set,java.util.List)" class="member-name-link">collectComponents(Map&lt;Long, Set&lt;Long&gt;&gt;, Set&lt;Long&gt;, List&lt;Set&lt;Long&gt;&gt;)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
@@ -131,9 +201,21 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Configures the owner and modality of an alert.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#configureChatList()" class="member-name-link">configureChatList()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Displays message content, sender, time and reply.</div>
+</dd>
 <dt><a href="toysocial/controller/RaportController.html#configureFriendshipChart(javafx.scene.chart.XYChart.Series)" class="member-name-link">configureFriendshipChart(XYChart.Series&lt;String, Number&gt;)</a> - Method in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>
 <div class="block">Configures the axes of the monthly friendship chart.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#configureFriendsList()" class="member-name-link">configureFriendsList()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Displays friend names and unread message indicators.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#configureRequestsList()" class="member-name-link">configureRequestsList()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Displays the sender of each pending friend request.</div>
 </dd>
 <dt><a href="toysocial/controller/MessageAlert.html#confirm(java.lang.String)" class="member-name-link">confirm(String)</a> - Static method in class controller.<a href="toysocial/controller/MessageAlert.html" title="class in controller">MessageAlert</a></dt>
 <dd>
@@ -151,8 +233,6 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/controller/package-summary.html">controller</a> - package controller</dt>
 <dd>&nbsp;</dd>
-<dt><a href="toysocial/app/StartApplication.html#controller" class="member-name-link">controller</a> - Variable in class app.<a href="toysocial/app/StartApplication.html" title="class in app">StartApplication</a></dt>
-<dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/raport/MonthlyFriendshipStat.html#count" class="member-name-link">count</a> - Variable in record class domain.raport.<a href="toysocial/domain/raport/MonthlyFriendshipStat.html" title="class in domain.raport">MonthlyFriendshipStat</a></dt>
 <dd>
 <div class="block">The field for the <code>count</code> record component.</div>
@@ -169,10 +249,16 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the value of the <code>count</code> record component.</div>
 </dd>
+<dt><a href="toysocial/repository/RepositoryFactory.html#createAuthenticationRepository()" class="member-name-link">createAuthenticationRepository()</a> - Method in class repository.<a href="toysocial/repository/RepositoryFactory.html" title="class in repository">RepositoryFactory</a></dt>
+<dd>
+<div class="block">Creates the authentication repository.</div>
+</dd>
 <dt><a href="toysocial/repository/RepositoryFactory.html#createCererePrietenieRepository()" class="member-name-link">createCererePrietenieRepository()</a> - Method in class repository.<a href="toysocial/repository/RepositoryFactory.html" title="class in repository">RepositoryFactory</a></dt>
 <dd>
 <div class="block">Creates the database repository for friend requests.</div>
 </dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html#CREATED" class="member-name-link">CREATED</a> - Enum constant in enum class utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/PrietenieFileRepository.html#createEntityAsString(domain.Friendship)" class="member-name-link">createEntityAsString(Friendship)</a> - Method in class repository.<a href="toysocial/repository/PrietenieFileRepository.html" title="class in repository">PrietenieFileRepository</a></dt>
 <dd>
 <div class="block">Converts a friendship object into a line for a file</div>
@@ -185,6 +271,10 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/PrietenieDbRepository.html#createFriendship(java.sql.ResultSet)" class="member-name-link">createFriendship(ResultSet)</a> - Method in class repository.<a href="toysocial/repository/PrietenieDbRepository.html" title="class in repository">PrietenieDbRepository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/RepositoryFactory.html#createMessageRepository()" class="member-name-link">createMessageRepository()</a> - Method in class repository.<a href="toysocial/repository/RepositoryFactory.html" title="class in repository">RepositoryFactory</a></dt>
+<dd>
+<div class="block">Creates the message repository.</div>
+</dd>
 <dt><a href="toysocial/repository/RepositoryFactory.html#createPrietenieRepository(validation.Validator)" class="member-name-link">createPrietenieRepository(Validator&lt;Friendship&gt;)</a> - Method in class repository.<a href="toysocial/repository/RepositoryFactory.html" title="class in repository">RepositoryFactory</a></dt>
 <dd>
 <div class="block">Creates the configured friendship repository.</div>
@@ -207,9 +297,13 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/RaportController.html#currentUser" class="member-name-link">currentUser</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#currentUser" class="member-name-link">currentUser</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#currentUserLabel" class="member-name-link">currentUserLabel</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/RaportController.html#currentUserLabel" class="member-name-link">currentUserLabel</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#currentUserLabel" class="member-name-link">currentUserLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 </dl>
 <h2 class="title" id="I:D">D</h2>
@@ -219,6 +313,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="toysocial/ui/ConsoleUI.html#databaseMode" class="member-name-link">databaseMode</a> - Variable in class ui.<a href="toysocial/ui/ConsoleUI.html" title="class in ui">ConsoleUI</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#date" class="member-name-link">date</a> - Variable in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#date" class="member-name-link">date</a> - Variable in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/raport/HistoryEntry.html#date" class="member-name-link">date</a> - Variable in record class domain.raport.<a href="toysocial/domain/raport/HistoryEntry.html" title="class in domain.raport">HistoryEntry</a></dt>
 <dd>
@@ -254,6 +350,12 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Unregisters the controller from the service.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#dispose()" class="member-name-link">dispose()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Unregisters the controller from application events.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#disposed" class="member-name-link">disposed</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#distances(java.util.Map,java.util.Map,java.util.Set)" class="member-name-link">distances(Map&lt;Long, Set&lt;Long&gt;&gt;, Map&lt;Long, Integer&gt;, Set&lt;Long&gt;)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/package-summary.html">domain</a> - package domain</dt>
@@ -311,7 +413,37 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/domain/Tuple.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in class domain.<a href="toysocial/domain/Tuple.html" title="class in domain">Tuple</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class utils.events.<a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></dt>
+<dd>
+<div class="block">Indicates whether some other object is "equal to" this one.</div>
+</dd>
+<dt><a href="toysocial/utils/events/Event.html" class="type-name-link" title="interface in utils.events">Event</a> - Interface in <a href="toysocial/utils/events/package-summary.html">utils.events</a></dt>
+<dd>
+<div class="block">Marker interface for typed application events.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventObservable.html" class="type-name-link" title="interface in utils.observer">EventObservable&lt;E&gt;</a> - Interface in <a href="toysocial/utils/observer/package-summary.html">utils.observer</a></dt>
+<dd>
+<div class="block">Publishes typed events to registered observers.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventObserver.html" class="type-name-link" title="interface in utils.observer">EventObserver&lt;E&gt;</a> - Interface in <a href="toysocial/utils/observer/package-summary.html">utils.observer</a></dt>
+<dd>
+<div class="block">Receives events of a specific type.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventPublisher.html" class="type-name-link" title="class in utils.observer">EventPublisher&lt;E&gt;</a> - Class in <a href="toysocial/utils/observer/package-summary.html">utils.observer</a></dt>
+<dd>
+<div class="block">Thread-safe implementation of typed event publishing.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventPublisher.html#%3Cinit%3E()" class="member-name-link">EventPublisher()</a> - Constructor for class utils.observer.<a href="toysocial/utils/observer/EventPublisher.html" title="class in utils.observer">EventPublisher</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/exceptions/package-summary.html">exceptions</a> - package exceptions</dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/app/StartApplication.html#executor" class="member-name-link">executor</a> - Variable in class app.<a href="toysocial/app/StartApplication.html" title="class in app">StartApplication</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html#executor" class="member-name-link">executor</a> - Variable in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/CererePrietenieDbRepository.html#existsPending(java.lang.Long,java.lang.Long)" class="member-name-link">existsPending(Long, Long)</a> - Method in class repository.<a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></dt>
 <dd>
@@ -371,6 +503,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Retrives users ordered by ID using SQL pagination.</div>
 </dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#findConversation(java.lang.Long,java.lang.Long)" class="member-name-link">findConversation(Long, Long)</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Returns the conversation using a single SELECT.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageRepository.html#findConversation(java.lang.Long,java.lang.Long)" class="member-name-link">findConversation(Long, Long)</a> - Method in interface repository.<a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a></dt>
+<dd>
+<div class="block">Returns the chronological conversation between two users.</div>
+</dd>
 <dt><a href="toysocial/repository/FriendshipPagingRepository.html#findFriendsOnPage(java.lang.Long,util.paging.Pageable)" class="member-name-link">findFriendsOnPage(Long, Pageable)</a> - Method in interface repository.<a href="toysocial/repository/FriendshipPagingRepository.html" title="interface in repository">FriendshipPagingRepository</a></dt>
 <dd>
 <div class="block">Retrieves a page of friends for a user.</div>
@@ -389,6 +529,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Find a request by its identifier.</div>
 </dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#findOne(java.lang.Long)" class="member-name-link">findOne(Long)</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Finds a message by its ID.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageRepository.html#findOne(java.lang.Long)" class="member-name-link">findOne(Long)</a> - Method in interface repository.<a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a></dt>
+<dd>
+<div class="block">Finds a message by its identifier.</div>
+</dd>
 <dt><a href="toysocial/repository/UtilizatorDbRepository.html#findOne(java.lang.Long)" class="member-name-link">findOne(Long)</a> - Method in class repository.<a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></dt>
 <dd>
 <div class="block">Finds a user by its identifier.</div>
@@ -400,6 +548,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="toysocial/repository/CererePrietenieRepository.html#findReceived(java.lang.Long)" class="member-name-link">findReceived(Long)</a> - Method in interface repository.<a href="toysocial/repository/CererePrietenieRepository.html" title="interface in repository">CererePrietenieRepository</a></dt>
 <dd>
 <div class="block">Returns the requests received by a user.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#findUnreadSenders(java.lang.Long)" class="member-name-link">findUnreadSenders(Long)</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Returns the senders of unread messages.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageRepository.html#findUnreadSenders(java.lang.Long)" class="member-name-link">findUnreadSenders(Long)</a> - Method in interface repository.<a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a></dt>
+<dd>
+<div class="block">Returns the identifiers of users who sent unread messages.</div>
 </dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#findUser(long)" class="member-name-link">findUser(long)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>
@@ -418,6 +574,20 @@ loadScripts(document, 'script');</script>
 <dt><a href="toysocial/controller/MainController.html#friendIdColumn" class="member-name-link">friendIdColumn</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#friendNameColumn" class="member-name-link">friendNameColumn</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html" class="type-name-link" title="class in utils.events">FriendRequestEvent</a> - Record Class in <a href="toysocial/utils/events/package-summary.html">utils.events</a></dt>
+<dd>
+<div class="block">Describes a change to a friend request.</div>
+</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#%3Cinit%3E(utils.events.FriendRequestEventType,domain.CererePrietenie)" class="member-name-link">FriendRequestEvent(FriendRequestEventType, CererePrietenie)</a> - Constructor for record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>FriendRequestEvent</code> record class.</div>
+</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html" class="type-name-link" title="enum class in utils.events">FriendRequestEventType</a> - Enum Class in <a href="toysocial/utils/events/package-summary.html">utils.events</a></dt>
+<dd>
+<div class="block">Defines the possible friend request events.</div>
+</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html#%3Cinit%3E()" class="member-name-link">FriendRequestEventType()</a> - Constructor for enum class utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/FriendRequestStatus.html" class="type-name-link" title="enum class in domain">FriendRequestStatus</a> - Enum Class in <a href="toysocial/domain/package-summary.html">domain</a></dt>
 <dd>
@@ -443,6 +613,8 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/service/CererePrietenieService.html#friendships" class="member-name-link">friendships</a> - Variable in class service.<a href="toysocial/service/CererePrietenieService.html" title="class in service">CererePrietenieService</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html#friendships" class="member-name-link">friendships</a> - Variable in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html#friendships" class="member-name-link">friendships</a> - Variable in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#friendships" class="member-name-link">friendships</a> - Variable in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
@@ -465,7 +637,11 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates a friendship validator.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#friendsList" class="member-name-link">friendsList</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#friendsModel" class="member-name-link">friendsModel</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#friendsModel" class="member-name-link">friendsModel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#friendsPageLabel" class="member-name-link">friendsPageLabel</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
@@ -485,11 +661,17 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#from" class="member-name-link">from</a> - Variable in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#from" class="member-name-link">from</a> - Variable in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/RaportController.html#fromDate" class="member-name-link">fromDate</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/RaportController.html#fullName(domain.User)" class="member-name-link">fullName(User)</a> - Method in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>
 <div class="block">Returns the full name of a user.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#fullName(domain.User)" class="member-name-link">fullName(User)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Returns the user's full name.</div>
 </dd>
 <dt><a href="toysocial/service/RaportService.html#fullName(domain.User)" class="member-name-link">fullName(User)</a> - Method in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>
@@ -502,11 +684,21 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Opens a database connection.</div>
 </dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#getConnection()" class="member-name-link">getConnection()</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Opens a database connection.</div>
+</dd>
 <dt><a href="toysocial/repository/PrietenieDbRepository.html#getConnection()" class="member-name-link">getConnection()</a> - Method in class repository.<a href="toysocial/repository/PrietenieDbRepository.html" title="class in repository">PrietenieDbRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UtilizatorDbRepository.html#getConnection()" class="member-name-link">getConnection()</a> - Method in class repository.<a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html#getConversation(java.lang.Long,java.lang.Long)" class="member-name-link">getConversation(Long, Long)</a> - Method in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Returns the conversation between two friends.</div>
+</dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#getDate()" class="member-name-link">getDate()</a> - Method in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#getDate()" class="member-name-link">getDate()</a> - Method in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/util/paging/Page.html#getElementsOnPage()" class="member-name-link">getElementsOnPage()</a> - Method in class util.paging.<a href="toysocial/util/paging/Page.html" title="class in util.paging">Page</a></dt>
 <dd>&nbsp;</dd>
@@ -538,6 +730,8 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#getFrom()" class="member-name-link">getFrom()</a> - Method in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#getFrom()" class="member-name-link">getFrom()</a> - Method in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html#getHistory(java.lang.Long,java.time.LocalDate,java.time.LocalDate)" class="member-name-link">getHistory(Long, LocalDate, LocalDate)</a> - Method in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>
 <div class="block">Returns the chronological history of a user.</div>
@@ -545,6 +739,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="toysocial/domain/Entity.html#getId()" class="member-name-link">getId()</a> - Method in class domain.<a href="toysocial/domain/Entity.html" title="class in domain">Entity</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/User.html#getLastName()" class="member-name-link">getLastName()</a> - Method in class domain.<a href="toysocial/domain/User.html" title="class in domain">User</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/ChatItem.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html#getMonthlyFriendshipStatistics(java.lang.Long)" class="member-name-link">getMonthlyFriendshipStatistics(Long)</a> - Method in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>
@@ -566,6 +762,8 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the requests received by a user.</div>
 </dd>
+<dt><a href="toysocial/domain/Message.html#getReply()" class="member-name-link">getReply()</a> - Method in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html#getRequestStatistics(java.lang.Long)" class="member-name-link">getRequestStatistics(Long)</a> - Method in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>
 <div class="block">Counts sent and received requests by status.</div>
@@ -584,9 +782,15 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the complete statistical report for a user.</div>
 </dd>
+<dt><a href="toysocial/controller/ChatItem.html#getStatus()" class="member-name-link">getStatus()</a> - Method in class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#getStatus()" class="member-name-link">getStatus()</a> - Method in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#getText()" class="member-name-link">getText()</a> - Method in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#getTo()" class="member-name-link">getTo()</a> - Method in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#getTo()" class="member-name-link">getTo()</a> - Method in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html#getTopUsers(int)" class="member-name-link">getTopUsers(int)</a> - Method in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>
@@ -594,6 +798,10 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/util/paging/Page.html#getTotalNumberOfElements()" class="member-name-link">getTotalNumberOfElements()</a> - Method in class util.paging.<a href="toysocial/util/paging/Page.html" title="class in util.paging">Page</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html#getUnreadSenders(java.lang.Long)" class="member-name-link">getUnreadSenders(Long)</a> - Method in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Returns the senders of unread messages for a user.</div>
+</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#getUsers()" class="member-name-link">getUsers()</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#getUsersByCombinedCriteria(java.lang.String,java.lang.String,long)" class="member-name-link">getUsersByCombinedCriteria(String, String, long)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
@@ -623,9 +831,17 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Approves the selected received request.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#handleApprove()" class="member-name-link">handleApprove()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Approves the selected friend request.</div>
+</dd>
 <dt><a href="toysocial/controller/EditUserController.html#handleCancel()" class="member-name-link">handleCancel()</a> - Method in class controller.<a href="toysocial/controller/EditUserController.html" title="class in controller">EditUserController</a></dt>
 <dd>
 <div class="block">Closes the editor without saving</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handleCancelReply()" class="member-name-link">handleCancelReply()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Cancels the selected reply.</div>
 </dd>
 <dt><a href="toysocial/controller/MainController.html#handleDeleteUser()" class="member-name-link">handleDeleteUser()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
@@ -639,21 +855,57 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Generates the chronological history report.</div>
 </dd>
+<dt><a href="toysocial/controller/LoginController.html#handleLogin()" class="member-name-link">handleLogin()</a> - Method in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>
+<div class="block">Authenticates a user and opens a new session window.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handleNext()" class="member-name-link">handleNext()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Loads the next page.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handlePrevious()" class="member-name-link">handlePrevious()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Loads the previous page.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handleRecipients()" class="member-name-link">handleRecipients()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Allows the user to select multiple message recipients.</div>
+</dd>
 <dt><a href="toysocial/controller/MainController.html#handleReject()" class="member-name-link">handleReject()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
 <div class="block">Rejects the selected received request.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handleReject()" class="member-name-link">handleReject()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Rejects the selected friend request.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handleReply()" class="member-name-link">handleReply()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Selects a received message as the reply target.</div>
 </dd>
 <dt><a href="toysocial/controller/MainController.html#handleReports()" class="member-name-link">handleReports()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
 <div class="block">Opens the reports window for the selected user.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#handleReports()" class="member-name-link">handleReports()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Opens reports for the authenticated user.</div>
+</dd>
 <dt><a href="toysocial/controller/EditUserController.html#handleSave()" class="member-name-link">handleSave()</a> - Method in class controller.<a href="toysocial/controller/EditUserController.html" title="class in controller">EditUserController</a></dt>
 <dd>
 <div class="block">Saves a new or modified user.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#handleSend()" class="member-name-link">handleSend()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Sends a message asynchronously to the selected recipients.</div>
+</dd>
 <dt><a href="toysocial/controller/MainController.html#handleSendRequest()" class="member-name-link">handleSendRequest()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
 <div class="block">Sends a request from the selected user</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#handleSendRequest()" class="member-name-link">handleSendRequest()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Sends a friend request from the authenticated user.</div>
 </dd>
 <dt><a href="toysocial/controller/RaportController.html#handleStatistics()" class="member-name-link">handleStatistics()</a> - Method in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>
@@ -697,6 +949,14 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/domain/Tuple.html#hashCode()" class="member-name-link">hashCode()</a> - Method in class domain.<a href="toysocial/domain/Tuple.html" title="class in domain">Tuple</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html#hashCode()" class="member-name-link">hashCode()</a> - Method in record class utils.events.<a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></dt>
+<dd>
+<div class="block">Returns a hash code value for this object.</div>
+</dd>
 <dt><a href="toysocial/controller/RaportController.html#historyDateColumn" class="member-name-link">historyDateColumn</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/raport/HistoryEntry.html" class="type-name-link" title="class in domain.raport">HistoryEntry</a> - Record Class in <a href="toysocial/domain/raport/package-summary.html">domain.raport</a></dt>
@@ -731,6 +991,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="toysocial/controller/RaportController.html#initialize()" class="member-name-link">initialize()</a> - Method in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>
 <div class="block">Initializes the graphical components.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#initialize()" class="member-name-link">initialize()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Initializes graphical models and cell factories.</div>
 </dd>
 <dt><a href="toysocial/controller/RaportController.html#initializeHistoryTable()" class="member-name-link">initializeHistoryTable()</a> - Method in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>
@@ -771,14 +1035,36 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Reloads the current user's friends page.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#loadFriends()" class="member-name-link">loadFriends()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Loads only the current page of friends.</div>
+</dd>
 <dt><a href="toysocial/repository/AbstractFileRepository.html#loadFromFile()" class="member-name-link">loadFromFile()</a> - Method in class repository.<a href="toysocial/repository/AbstractFileRepository.html" title="class in repository">AbstractFileRepository</a></dt>
 <dd>
 <div class="block">Loads and validates entities from the configured file.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#loadRequests()" class="member-name-link">loadRequests()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Loads pending friend requests received by the user.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#loadUnreadMessages()" class="member-name-link">loadUnreadMessages()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Loads persistent unread messages indicators.</div>
 </dd>
 <dt><a href="toysocial/controller/MainController.html#loadUsers()" class="member-name-link">loadUsers()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
 <div class="block">Reloads the current users page.</div>
 </dd>
+<dt><a href="toysocial/service/AuthenticationService.html#login(java.lang.String,java.lang.String)" class="member-name-link">login(String, String)</a> - Method in class service.<a href="toysocial/service/AuthenticationService.html" title="class in service">AuthenticationService</a></dt>
+<dd>
+<div class="block">Authenticates a user using a username and password.\</div>
+</dd>
+<dt><a href="toysocial/controller/LoginController.html" class="type-name-link" title="class in controller">LoginController</a> - Class in <a href="toysocial/controller/package-summary.html">controller</a></dt>
+<dd>
+<div class="block">Controls the login window and opens the user sessions.</div>
+</dd>
+<dt><a href="toysocial/controller/LoginController.html#%3Cinit%3E()" class="member-name-link">LoginController()</a> - Constructor for class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
 </dl>
 <h2 class="title" id="I:M">M</h2>
 <dl class="index">
@@ -800,14 +1086,91 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/controller/MainController.html#%3Cinit%3E()" class="member-name-link">MainController()</a> - Constructor for class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#markAsRead(java.lang.Long,java.lang.Long)" class="member-name-link">markAsRead(Long, Long)</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Marks messages received from a sender as read.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageRepository.html#markAsRead(java.lang.Long,java.lang.Long)" class="member-name-link">markAsRead(Long, Long)</a> - Method in interface repository.<a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a></dt>
+<dd>
+<div class="block">Marks received messages from a sender as read.</div>
+</dd>
+<dt><a href="toysocial/service/MessageService.html#markAsRead(java.lang.Long,java.lang.Long)" class="member-name-link">markAsRead(Long, Long)</a> - Method in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Marks received messages from a sender as read.</div>
+</dd>
+<dt><a href="toysocial/controller/ChatItem.html#markFailed()" class="member-name-link">markFailed()</a> - Method in class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
+<dd>
+<div class="block">Marks the message as failed.</div>
+</dd>
+<dt><a href="toysocial/controller/ChatItem.html#markSent(domain.Message)" class="member-name-link">markSent(Message)</a> - Method in class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
+<dd>
+<div class="block">Replaces the temporary message with the saved message.</div>
+</dd>
 <dt><a href="toysocial/repository/RepositoryType.html#MEMORY" class="member-name-link">MEMORY</a> - Enum constant in enum class repository.<a href="toysocial/repository/RepositoryType.html" title="enum class in repository">RepositoryType</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/ChatItem.html#message" class="member-name-link">message</a> - Variable in class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html#message" class="member-name-link">message</a> - Variable in record class utils.events.<a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></dt>
+<dd>
+<div class="block">The field for the <a href="./toysocial/utils/events/MessageEvent.html#param-message"><code>message</code></a> record component.</div>
+</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html#message()" class="member-name-link">message()</a> - Method in record class utils.events.<a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./toysocial/utils/events/MessageEvent.html#param-message"><code>message</code></a> record component.</div>
+</dd>
+<dt><a href="toysocial/domain/Message.html" class="type-name-link" title="class in domain">Message</a> - Class in <a href="toysocial/domain/package-summary.html">domain</a></dt>
+<dd>
+<div class="block">Represents a message sent to one or more users.</div>
+</dd>
+<dt><a href="toysocial/domain/Message.html#%3Cinit%3E(java.lang.Long,domain.User,java.util.List,java.lang.String,java.time.LocalDateTime,domain.Message)" class="member-name-link">Message(Long, User, List&lt;User&gt;, String, LocalDateTime, Message)</a> - Constructor for class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>
+<div class="block">Creates a message</div>
+</dd>
 <dt><a href="toysocial/controller/MessageAlert.html" class="type-name-link" title="class in controller">MessageAlert</a> - Class in <a href="toysocial/controller/package-summary.html">controller</a></dt>
 <dd>
 <div class="block">Displays application messages using JavaFx alerts.</div>
 </dd>
 <dt><a href="toysocial/controller/MessageAlert.html#%3Cinit%3E()" class="member-name-link">MessageAlert()</a> - Constructor for class controller.<a href="toysocial/controller/MessageAlert.html" title="class in controller">MessageAlert</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html" class="type-name-link" title="class in repository">MessageDbRepository</a> - Class in <a href="toysocial/repository/package-summary.html">repository</a></dt>
+<dd>
+<div class="block">JDBC implementation of message persistence.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#%3Cinit%3E(java.lang.String,java.lang.String,java.lang.String)" class="member-name-link">MessageDbRepository(String, String, String)</a> - Constructor for class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Creates the message repository.</div>
+</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html" class="type-name-link" title="class in utils.events">MessageEvent</a> - Record Class in <a href="toysocial/utils/events/package-summary.html">utils.events</a></dt>
+<dd>
+<div class="block">Event published after a message is persisted.</div>
+</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html#%3Cinit%3E(domain.Message)" class="member-name-link">MessageEvent(Message)</a> - Constructor for record class utils.events.<a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></dt>
+<dd>
+<div class="block">Creates an instance of a <code>MessageEvent</code> record class.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#messageField" class="member-name-link">messageField</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#messageObserver" class="member-name-link">messageObserver</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageRepository.html" class="type-name-link" title="interface in repository">MessageRepository</a> - Interface in <a href="toysocial/repository/package-summary.html">repository</a></dt>
+<dd>
+<div class="block">Defines persistence operations for messages.</div>
+</dd>
+<dt><a href="toysocial/service/MessageService.html#messages" class="member-name-link">messages</a> - Variable in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/LoginController.html#messageService" class="member-name-link">messageService</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#messageService" class="member-name-link">messageService</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html" class="type-name-link" title="class in service">MessageService</a> - Class in <a href="toysocial/service/package-summary.html">service</a></dt>
+<dd>
+<div class="block">Implements message validation, persistence
+ and asynchronous sending.</div>
+</dd>
+<dt><a href="toysocial/service/MessageService.html#%3Cinit%3E(repository.MessageRepository,repository.Repository,repository.Repository,java.util.concurrent.ExecutorService)" class="member-name-link">MessageService(MessageRepository, Repository&lt;Long, User&gt;, Repository&lt;Tuple&lt;Long, Long&gt;, Friendship&gt;, ExecutorService)</a> - Constructor for class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Creates the message service.</div>
+</dd>
 <dt><a href="toysocial/domain/raport/MonthlyFriendshipStat.html#month" class="member-name-link">month</a> - Variable in record class domain.raport.<a href="toysocial/domain/raport/MonthlyFriendshipStat.html" title="class in domain.raport">MonthlyFriendshipStat</a></dt>
 <dd>
 <div class="block">The field for the <code>month</code> record component.</div>
@@ -843,6 +1206,8 @@ loadScripts(document, 'script');</script>
 </dl>
 <h2 class="title" id="I:N">N</h2>
 <dl class="index">
+<dt><a href="toysocial/controller/UserController.html#nextButton" class="member-name-link">nextButton</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#nextFriendsButton" class="member-name-link">nextFriendsButton</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#nextFriendsPage()" class="member-name-link">nextFriendsPage()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
@@ -864,6 +1229,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="toysocial/utils/observer/Observable.html#notifyObservers()" class="member-name-link">notifyObservers()</a> - Method in interface utils.observer.<a href="toysocial/utils/observer/Observable.html" title="interface in utils.observer">Observable</a></dt>
 <dd>
 <div class="block">Notifies all registered observers.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventObservable.html#notifyObservers(E)" class="member-name-link">notifyObservers(E)</a> - Method in interface utils.observer.<a href="toysocial/utils/observer/EventObservable.html" title="interface in utils.observer">EventObservable</a></dt>
+<dd>
+<div class="block">Publishes an event.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventPublisher.html#notifyObservers(E)" class="member-name-link">notifyObservers(E)</a> - Method in class utils.observer.<a href="toysocial/utils/observer/EventPublisher.html" title="class in utils.observer">EventPublisher</a></dt>
+<dd>
+<div class="block">Publishes an event to registered observers.</div>
 </dd>
 <dt><a href="toysocial/domain/raport/UserStat.html#nrPrieteni" class="member-name-link">nrPrieteni</a> - Variable in record class domain.raport.<a href="toysocial/domain/raport/UserStat.html" title="class in domain.raport">UserStat</a></dt>
 <dd>
@@ -892,6 +1265,17 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#observers" class="member-name-link">observers</a> - Variable in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/observer/EventPublisher.html#observers" class="member-name-link">observers</a> - Variable in class utils.observer.<a href="toysocial/utils/observer/EventPublisher.html" title="class in utils.observer">EventPublisher</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#onFriendRequestEvent(utils.events.FriendRequestEvent)" class="member-name-link">onFriendRequestEvent(FriendRequestEvent)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Updates only the parts of the window affected by a request event.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#onMessageEvent(utils.events.MessageEvent)" class="member-name-link">onMessageEvent(MessageEvent)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Handles incoming message events without reloading
+ the conversation.</div>
+</dd>
 <dt><a href="toysocial/domain/raport/HistoryEntry.html#otherUser" class="member-name-link">otherUser</a> - Variable in record class domain.raport.<a href="toysocial/domain/raport/HistoryEntry.html" title="class in domain.raport">HistoryEntry</a></dt>
 <dd>
 <div class="block">The field for the <code>otherUser</code> record component.</div>
@@ -922,9 +1306,17 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates a pagination request.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#pageLabel" class="member-name-link">pageLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#pageNumber" class="member-name-link">pageNumber</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/util/paging/Pageable.html#pageNumber" class="member-name-link">pageNumber</a> - Variable in class util.paging.<a href="toysocial/util/paging/Pageable.html" title="class in util.paging">Pageable</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/LoginController.html#pageSize" class="member-name-link">pageSize</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#pageSize" class="member-name-link">pageSize</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#pageSize" class="member-name-link">pageSize</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/ui/ConsoleUI.html#pageSize" class="member-name-link">pageSize</a> - Variable in class ui.<a href="toysocial/ui/ConsoleUI.html" title="class in ui">ConsoleUI</a></dt>
 <dd>&nbsp;</dd>
@@ -934,15 +1326,23 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Extends a repository with database pagination support.</div>
 </dd>
+<dt><a href="toysocial/repository/AuthenticationDbRepository.html#password" class="member-name-link">password</a> - Variable in class repository.<a href="toysocial/repository/AuthenticationDbRepository.html" title="class in repository">AuthenticationDbRepository</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/CererePrietenieDbRepository.html#password" class="member-name-link">password</a> - Variable in class repository.<a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#password" class="member-name-link">password</a> - Variable in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/PrietenieDbRepository.html#password" class="member-name-link">password</a> - Variable in class repository.<a href="toysocial/repository/PrietenieDbRepository.html" title="class in repository">PrietenieDbRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UtilizatorDbRepository.html#password" class="member-name-link">password</a> - Variable in class repository.<a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/LoginController.html#passwordField" class="member-name-link">passwordField</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UserFileRepository.html#path" class="member-name-link">path</a> - Variable in class repository.<a href="toysocial/repository/UserFileRepository.html" title="class in repository">UserFileRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/FriendRequestStatus.html#PENDING" class="member-name-link">PENDING</a> - Enum constant in enum class domain.<a href="toysocial/domain/FriendRequestStatus.html" title="enum class in domain">FriendRequestStatus</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#pendingItems" class="member-name-link">pendingItems</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UserFileRepository.html#persist()" class="member-name-link">persist()</a> - Method in class repository.<a href="toysocial/repository/UserFileRepository.html" title="class in repository">UserFileRepository</a></dt>
 <dd>&nbsp;</dd>
@@ -950,6 +1350,8 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates a predicate for a given first name.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#previousButton" class="member-name-link">previousButton</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#previousFriendsButton" class="member-name-link">previousFriendsButton</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#previousFriendsPage()" class="member-name-link">previousFriendsPage()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
@@ -989,7 +1391,11 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/controller/RaportController.html#%3Cinit%3E()" class="member-name-link">RaportController()</a> - Constructor for class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/LoginController.html#raportService" class="member-name-link">raportService</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#raportService" class="member-name-link">raportService</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#raportService" class="member-name-link">raportService</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html" class="type-name-link" title="class in service">RaportService</a> - Class in <a href="toysocial/service/package-summary.html">service</a></dt>
 <dd>
@@ -1001,16 +1407,38 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/ui/ConsoleUI.html#readId(java.lang.String)" class="member-name-link">readId(String)</a> - Method in class ui.<a href="toysocial/ui/ConsoleUI.html" title="class in ui">ConsoleUI</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#readMessages(java.sql.ResultSet)" class="member-name-link">readMessages(ResultSet)</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Groups SQL rows belonging to the same message.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#recipientsLabel" class="member-name-link">recipientsLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#refreshCurrentUser()" class="member-name-link">refreshCurrentUser()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
 <div class="block">Refreshes the selected user's friends and requests.</div>
 </dd>
 <dt><a href="toysocial/controller/MainController.html#refreshing" class="member-name-link">refreshing</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#refreshingFriends" class="member-name-link">refreshingFriends</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#refreshUnreadIndicators()" class="member-name-link">refreshUnreadIndicators()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Updates unread conversation indicators.</div>
+</dd>
 <dt><a href="toysocial/domain/FriendRequestStatus.html#REJECTED" class="member-name-link">REJECTED</a> - Enum constant in enum class domain.<a href="toysocial/domain/FriendRequestStatus.html" title="enum class in domain">FriendRequestStatus</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html#REJECTED" class="member-name-link">REJECTED</a> - Enum constant in enum class utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#removeFriendship(long,long)" class="member-name-link">removeFriendship(long, long)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/observer/EventObservable.html#removeObserver(utils.observer.EventObserver)" class="member-name-link">removeObserver(EventObserver&lt;E&gt;)</a> - Method in interface utils.observer.<a href="toysocial/utils/observer/EventObservable.html" title="interface in utils.observer">EventObservable</a></dt>
+<dd>
+<div class="block">Removes an observer.</div>
+</dd>
+<dt><a href="toysocial/utils/observer/EventPublisher.html#removeObserver(utils.observer.EventObserver)" class="member-name-link">removeObserver(EventObserver&lt;E&gt;)</a> - Method in class utils.observer.<a href="toysocial/utils/observer/EventPublisher.html" title="class in utils.observer">EventPublisher</a></dt>
+<dd>
+<div class="block">Removes a registered observer.</div>
+</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#removeObserver(utils.observer.Observer)" class="member-name-link">removeObserver(Observer)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>
 <div class="block">Removes a service observer.</div>
@@ -1021,7 +1449,13 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#removeUser(long)" class="member-name-link">removeUser(long)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#reply" class="member-name-link">reply</a> - Variable in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#replyLabel" class="member-name-link">replyLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/package-summary.html">repository</a> - package repository</dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/service/AuthenticationService.html#repository" class="member-name-link">repository</a> - Variable in class service.<a href="toysocial/service/AuthenticationService.html" title="class in service">AuthenticationService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/Repository.html" class="type-name-link" title="interface in repository">Repository&lt;ID,<wbr>E&gt;</a> - Interface in <a href="toysocial/repository/package-summary.html">repository</a></dt>
 <dd>
@@ -1048,9 +1482,19 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/RepositoryType.html#%3Cinit%3E()" class="member-name-link">RepositoryType()</a> - Constructor for enum class repository.<a href="toysocial/repository/RepositoryType.html" title="enum class in repository">RepositoryType</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#request" class="member-name-link">request</a> - Variable in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">The field for the <code>request</code> record component.</div>
+</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#request()" class="member-name-link">request()</a> - Method in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">Returns the value of the <code>request</code> record component.</div>
+</dd>
 <dt><a href="toysocial/controller/MainController.html#requestDateColumn" class="member-name-link">requestDateColumn</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#requestFromColumn" class="member-name-link">requestFromColumn</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#requestObserver" class="member-name-link">requestObserver</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/CererePrietenieService.html#requests" class="member-name-link">requests</a> - Variable in class service.<a href="toysocial/service/CererePrietenieService.html" title="class in service">CererePrietenieService</a></dt>
 <dd>&nbsp;</dd>
@@ -1058,7 +1502,17 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/RaportController.html#requestsChart" class="member-name-link">requestsChart</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/LoginController.html#requestService" class="member-name-link">requestService</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#requestService" class="member-name-link">requestService</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#requestsLabel" class="member-name-link">requestsLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#requestsList" class="member-name-link">requestsList</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#requestsModel" class="member-name-link">requestsModel</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#requestsModel" class="member-name-link">requestsModel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#requestsTable" class="member-name-link">requestsTable</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
@@ -1082,6 +1536,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the configured friend request service.</div>
 </dd>
+<dt><a href="toysocial/service/MessageService.html#requireUser(java.lang.Long)" class="member-name-link">requireUser(Long)</a> - Method in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Returns a user or throws an exception if not found.</div>
+</dd>
 <dt><a href="toysocial/repository/CererePrietenieDbRepository.html#resolvedRequest(java.lang.Long,java.lang.Long,domain.FriendRequestStatus)" class="member-name-link">resolvedRequest(Long, Long, FriendRequestStatus)</a> - Method in class repository.<a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></dt>
 <dd>
 <div class="block">Resolves a pending request atomically and creates
@@ -1104,6 +1562,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Respond to a friend request and notifies the observers.</div>
 </dd>
+<dt><a href="toysocial/controller/UserController.html#respondToSelectedRequest(domain.FriendRequestStatus)" class="member-name-link">respondToSelectedRequest(FriendRequestStatus)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Resolves the selected request.</div>
+</dd>
 <dt><a href="toysocial/ui/ConsoleUI.html#run()" class="member-name-link">run()</a> - Method in class ui.<a href="toysocial/ui/ConsoleUI.html" title="class in ui">ConsoleUI</a></dt>
 <dd>&nbsp;</dd>
 </dl>
@@ -1115,6 +1577,14 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/repository/PrietenieDbRepository.html#save(domain.Friendship)" class="member-name-link">save(Friendship)</a> - Method in class repository.<a href="toysocial/repository/PrietenieDbRepository.html" title="class in repository">PrietenieDbRepository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#save(domain.Message)" class="member-name-link">save(Message)</a> - Method in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
+<dd>
+<div class="block">Saves a message and all its recipients atomically.</div>
+</dd>
+<dt><a href="toysocial/repository/MessageRepository.html#save(domain.Message)" class="member-name-link">save(Message)</a> - Method in interface repository.<a href="toysocial/repository/MessageRepository.html" title="interface in repository">MessageRepository</a></dt>
+<dd>
+<div class="block">Persists a message and its recipients.</div>
+</dd>
 <dt><a href="toysocial/repository/UserFileRepository.html#save(domain.User)" class="member-name-link">save(User)</a> - Method in class repository.<a href="toysocial/repository/UserFileRepository.html" title="class in repository">UserFileRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UtilizatorDbRepository.html#save(domain.User)" class="member-name-link">save(User)</a> - Method in class repository.<a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></dt>
@@ -1135,6 +1605,20 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/Friendship.html#secondUserId" class="member-name-link">secondUserId</a> - Variable in class domain.<a href="toysocial/domain/Friendship.html" title="class in domain">Friendship</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#selectedFriend" class="member-name-link">selectedFriend</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#selectedRecipients" class="member-name-link">selectedRecipients</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#selectedReply" class="member-name-link">selectedReply</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#selectFriend(domain.User)" class="member-name-link">selectFriend(User)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Loads the conversation with the selected friend.</div>
+</dd>
+<dt><a href="toysocial/service/MessageService.html#sendAsync(java.lang.Long,java.util.List,java.lang.String,java.lang.Long)" class="member-name-link">sendAsync(Long, List&lt;Long&gt;, String, Long)</a> - Method in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
+<dd>
+<div class="block">Validates and sends a message asynchronously.</div>
+</dd>
 <dt><a href="toysocial/service/CererePrietenieService.html#sendFriendRequest(java.lang.Long,java.lang.Long)" class="member-name-link">sendFriendRequest(Long, Long)</a> - Method in class service.<a href="toysocial/service/CererePrietenieService.html" title="class in service">CererePrietenieService</a></dt>
 <dd>
 <div class="block">Sends a friend request between two distinct users.</div>
@@ -1177,6 +1661,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Configures the editor with its dependencies.</div>
 </dd>
+<dt><a href="toysocial/controller/LoginController.html#setServices(service.AuthenticationService,service.SocialNetworkService,service.CererePrietenieService,service.MessageService,service.RaportService,int)" class="member-name-link">setServices(AuthenticationService, SocialNetworkService, CererePrietenieService, MessageService, RaportService, int)</a> - Method in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>
+<div class="block">Configures the shared application services.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#setServices(service.SocialNetworkService,service.CererePrietenieService,service.MessageService,service.RaportService,domain.User,int,javafx.stage.Stage)" class="member-name-link">setServices(SocialNetworkService, CererePrietenieService, MessageService, RaportService, User, int, Stage)</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Configures the authenticated user and shared services.</div>
+</dd>
 <dt><a href="toysocial/controller/MainController.html#showEditDialog(domain.User)" class="member-name-link">showEditDialog(User)</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
 <div class="block">Opens the modal user editor.</div>
@@ -1209,9 +1701,19 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates the social network service.</div>
 </dd>
+<dt><a href="toysocial/controller/LoginController.html#socialService" class="member-name-link">socialService</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#socialService" class="member-name-link">socialService</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#sortChat()" class="member-name-link">sortChat()</a> - Method in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>
+<div class="block">Maintains chronological order in the conversation.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#stage" class="member-name-link">stage</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/app/StartApplication.html#start(javafx.stage.Stage)" class="member-name-link">start(Stage)</a> - Method in class app.<a href="toysocial/app/StartApplication.html" title="class in app">StartApplication</a></dt>
 <dd>
-<div class="block">Creates repositories, services and the main window.</div>
+<div class="block">Creates shared repositories, services and the login window.</div>
 </dd>
 <dt><a href="toysocial/app/StartApplication.html" class="type-name-link" title="class in app">StartApplication</a> - Class in <a href="toysocial/app/package-summary.html">app</a></dt>
 <dd>
@@ -1227,6 +1729,8 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates an instance of a <code>StatisticsReport</code> record class.</div>
 </dd>
+<dt><a href="toysocial/controller/ChatItem.html#status" class="member-name-link">status</a> - Variable in class controller.<a href="toysocial/controller/ChatItem.html" title="class in controller">ChatItem</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#status" class="member-name-link">status</a> - Variable in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/raport/HistoryEntry.html#status" class="member-name-link">status</a> - Variable in record class domain.raport.<a href="toysocial/domain/raport/HistoryEntry.html" title="class in domain.raport">HistoryEntry</a></dt>
@@ -1247,7 +1751,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/app/StartApplication.html#stop()" class="member-name-link">stop()</a> - Method in class app.<a href="toysocial/app/StartApplication.html" title="class in app">StartApplication</a></dt>
 <dd>
-<div class="block">Releases controller subscriptions on shutdown.</div>
+<div class="block">Releases the shared executor on application shutdown.</div>
 </dd>
 <dt><a href="toysocial/controller/RaportController.html#suggestionNameColumn" class="member-name-link">suggestionNameColumn</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
@@ -1258,7 +1762,13 @@ loadScripts(document, 'script');</script>
 </dl>
 <h2 class="title" id="I:T">T</h2>
 <dl class="index">
+<dt><a href="toysocial/domain/Message.html#text" class="member-name-link">text</a> - Variable in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#TIME_FORMAT" class="member-name-link">TIME_FORMAT</a> - Static variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/CererePrietenie.html#to" class="member-name-link">to</a> - Variable in class domain.<a href="toysocial/domain/CererePrietenie.html" title="class in domain">CererePrietenie</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/domain/Message.html#to" class="member-name-link">to</a> - Variable in class domain.<a href="toysocial/domain/Message.html" title="class in domain">Message</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/RaportController.html#toDate" class="member-name-link">toDate</a> - Variable in class controller.<a href="toysocial/controller/RaportController.html" title="class in controller">RaportController</a></dt>
 <dd>&nbsp;</dd>
@@ -1302,7 +1812,17 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/domain/User.html#toString()" class="member-name-link">toString()</a> - Method in class domain.<a href="toysocial/domain/User.html" title="class in domain">User</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#toString()" class="member-name-link">toString()</a> - Method in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
+<dt><a href="toysocial/utils/events/MessageEvent.html#toString()" class="member-name-link">toString()</a> - Method in record class utils.events.<a href="toysocial/utils/events/MessageEvent.html" title="class in utils.events">MessageEvent</a></dt>
+<dd>
+<div class="block">Returns a string representation of this record class.</div>
+</dd>
 <dt><a href="toysocial/util/paging/Page.html#totalNumberOfElements" class="member-name-link">totalNumberOfElements</a> - Variable in class util.paging.<a href="toysocial/util/paging/Page.html" title="class in util.paging">Page</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#totalPages" class="member-name-link">totalPages</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/module-summary.html">toysocial</a> - module toysocial</dt>
 <dd>&nbsp;</dd>
@@ -1318,7 +1838,15 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">The field for the <code>type</code> record component.</div>
 </dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#type" class="member-name-link">type</a> - Variable in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
+<dd>
+<div class="block">The field for the <code>type</code> record component.</div>
+</dd>
 <dt><a href="toysocial/domain/raport/HistoryEntry.html#type()" class="member-name-link">type()</a> - Method in record class domain.raport.<a href="toysocial/domain/raport/HistoryEntry.html" title="class in domain.raport">HistoryEntry</a></dt>
+<dd>
+<div class="block">Returns the value of the <code>type</code> record component.</div>
+</dd>
+<dt><a href="toysocial/utils/events/FriendRequestEvent.html#type()" class="member-name-link">type()</a> - Method in record class utils.events.<a href="toysocial/utils/events/FriendRequestEvent.html" title="class in utils.events">FriendRequestEvent</a></dt>
 <dd>
 <div class="block">Returns the value of the <code>type</code> record component.</div>
 </dd>
@@ -1326,6 +1854,10 @@ loadScripts(document, 'script');</script>
 <h2 class="title" id="I:U">U</h2>
 <dl class="index">
 <dt><a href="toysocial/ui/package-summary.html">ui</a> - package ui</dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#unreadMessagesLabel" class="member-name-link">unreadMessagesLabel</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html#unreadSenders" class="member-name-link">unreadSenders</a> - Variable in class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#update()" class="member-name-link">update()</a> - Method in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>
@@ -1349,11 +1881,19 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/Repository.html#update(E)" class="member-name-link">update(E)</a> - Method in interface repository.<a href="toysocial/repository/Repository.html" title="interface in repository">Repository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/observer/EventObserver.html#update(E)" class="member-name-link">update(E)</a> - Method in interface utils.observer.<a href="toysocial/utils/observer/EventObserver.html" title="interface in utils.observer">EventObserver</a></dt>
+<dd>
+<div class="block">Handles a published event.</div>
+</dd>
 <dt><a href="toysocial/repository/InMemoryRepository.html#update(T)" class="member-name-link">update(T)</a> - Method in class repository.<a href="toysocial/repository/InMemoryRepository.html" title="class in repository">InMemoryRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/SocialNetworkService.html#updateUser(long,java.lang.String,java.lang.String)" class="member-name-link">updateUser(long, String, String)</a> - Method in class service.<a href="toysocial/service/SocialNetworkService.html" title="class in service">SocialNetworkService</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/AuthenticationDbRepository.html#url" class="member-name-link">url</a> - Variable in class repository.<a href="toysocial/repository/AuthenticationDbRepository.html" title="class in repository">AuthenticationDbRepository</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/CererePrietenieDbRepository.html#url" class="member-name-link">url</a> - Variable in class repository.<a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#url" class="member-name-link">url</a> - Variable in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/PrietenieDbRepository.html#url" class="member-name-link">url</a> - Variable in class repository.<a href="toysocial/repository/PrietenieDbRepository.html" title="class in repository">PrietenieDbRepository</a></dt>
 <dd>&nbsp;</dd>
@@ -1383,6 +1923,12 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="toysocial/domain/User.html#%3Cinit%3E(java.lang.Long,java.lang.String,java.lang.String)" class="member-name-link">User(Long, String, String)</a> - Constructor for class domain.<a href="toysocial/domain/User.html" title="class in domain">User</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/UserController.html" class="type-name-link" title="class in controller">UserController</a> - Class in <a href="toysocial/controller/package-summary.html">controller</a></dt>
+<dd>
+<div class="block">Controls an authenticated user's social network window.</div>
+</dd>
+<dt><a href="toysocial/controller/UserController.html#%3Cinit%3E()" class="member-name-link">UserController()</a> - Constructor for class controller.<a href="toysocial/controller/UserController.html" title="class in controller">UserController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UserFileRepository.html" class="type-name-link" title="class in repository">UserFileRepository</a> - Class in <a href="toysocial/repository/package-summary.html">repository</a></dt>
 <dd>
 <div class="block">User repository persisted with to a simple id,firstName,lastName CSV file.</div>
@@ -1391,15 +1937,23 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/controller/MainController.html#userIdColumn" class="member-name-link">userIdColumn</a> - Variable in class controller.<a href="toysocial/controller/MainController.html" title="class in controller">MainController</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/AuthenticationDbRepository.html#username" class="member-name-link">username</a> - Variable in class repository.<a href="toysocial/repository/AuthenticationDbRepository.html" title="class in repository">AuthenticationDbRepository</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/CererePrietenieDbRepository.html#username" class="member-name-link">username</a> - Variable in class repository.<a href="toysocial/repository/CererePrietenieDbRepository.html" title="class in repository">CererePrietenieDbRepository</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/repository/MessageDbRepository.html#username" class="member-name-link">username</a> - Variable in class repository.<a href="toysocial/repository/MessageDbRepository.html" title="class in repository">MessageDbRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/PrietenieDbRepository.html#username" class="member-name-link">username</a> - Variable in class repository.<a href="toysocial/repository/PrietenieDbRepository.html" title="class in repository">PrietenieDbRepository</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UtilizatorDbRepository.html#username" class="member-name-link">username</a> - Variable in class repository.<a href="toysocial/repository/UtilizatorDbRepository.html" title="class in repository">UtilizatorDbRepository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/controller/LoginController.html#usernameField" class="member-name-link">usernameField</a> - Variable in class controller.<a href="toysocial/controller/LoginController.html" title="class in controller">LoginController</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/validation/FriendshipValidator.html#userRepository" class="member-name-link">userRepository</a> - Variable in class validation.<a href="toysocial/validation/FriendshipValidator.html" title="class in validation">FriendshipValidator</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/CererePrietenieService.html#users" class="member-name-link">users</a> - Variable in class service.<a href="toysocial/service/CererePrietenieService.html" title="class in service">CererePrietenieService</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="toysocial/service/MessageService.html#users" class="member-name-link">users</a> - Variable in class service.<a href="toysocial/service/MessageService.html" title="class in service">MessageService</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/service/RaportService.html#users" class="member-name-link">users</a> - Variable in class service.<a href="toysocial/service/RaportService.html" title="class in service">RaportService</a></dt>
 <dd>&nbsp;</dd>
@@ -1451,6 +2005,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="toysocial/repository/UtilizatorInMemoryRepository.html#%3Cinit%3E(validation.Validator)" class="member-name-link">UtilizatorInMemoryRepository(Validator&lt;User&gt;)</a> - Constructor for class repository.<a href="toysocial/repository/UtilizatorInMemoryRepository.html" title="class in repository">UtilizatorInMemoryRepository</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="toysocial/utils/events/package-summary.html">utils.events</a> - package utils.events</dt>
+<dd>&nbsp;</dd>
 <dt><a href="toysocial/utils/observer/package-summary.html">utils.observer</a> - package utils.observer</dt>
 <dd>&nbsp;</dd>
 </dl>
@@ -1494,6 +2050,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the enum constant of this class with the specified name.</div>
 </dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html#valueOf(java.lang.String)" class="member-name-link">valueOf(String)</a> - Static method in enum class utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this class with the specified name.</div>
+</dd>
 <dt><a href="toysocial/domain/FriendRequestStatus.html#values()" class="member-name-link">values()</a> - Static method in enum class domain.<a href="toysocial/domain/FriendRequestStatus.html" title="enum class in domain">FriendRequestStatus</a></dt>
 <dd>
 <div class="block">Returns an array containing the constants of this enum class, in
@@ -1504,13 +2064,18 @@ the order they are declared.</div>
 <div class="block">Returns an array containing the constants of this enum class, in
 the order they are declared.</div>
 </dd>
+<dt><a href="toysocial/utils/events/FriendRequestEventType.html#values()" class="member-name-link">values()</a> - Static method in enum class utils.events.<a href="toysocial/utils/events/FriendRequestEventType.html" title="enum class in utils.events">FriendRequestEventType</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum class, in
+the order they are declared.</div>
+</dd>
 </dl>
 <h2 class="title" id="I:W">W</h2>
 <dl class="index">
 <dt><a href="toysocial/repository/AbstractFileRepository.html#writeToFile()" class="member-name-link">writeToFile()</a> - Method in class repository.<a href="toysocial/repository/AbstractFileRepository.html" title="class in repository">AbstractFileRepository</a></dt>
 <dd>&nbsp;</dd>
 </dl>
-<a href="#I:A">A</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a></main>
+<a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes&nbsp;and&nbsp;Interfaces</a><span class="vertical-separator">|</span><a href="allpackages-index.html">All&nbsp;Packages</a><span class="vertical-separator">|</span><a href="constant-values.html">Constant&nbsp;Field&nbsp;Values</a><span class="vertical-separator">|</span><a href="serialized-form.html">Serialized&nbsp;Form</a></main>
 </div>
 </div>
 </body>

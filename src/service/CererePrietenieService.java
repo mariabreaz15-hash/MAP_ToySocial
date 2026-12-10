@@ -9,11 +9,13 @@ import repository.CererePrietenieRepository;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Objects;
-
+import utils.events.FriendRequestEvent;
+import utils.events.FriendRequestEventType;
+import utils.observer.EventPublisher;
 /**
  * Manages friend requests and their business rules.
  */
-public class CererePrietenieService {
+public class CererePrietenieService extends EventPublisher<FriendRequestEvent>{
     private final Repository<Long,User> users;
     private final Repository<Tuple<Long,Long>,Friendship> friendships;
     private final CererePrietenieRepository requests;
@@ -54,7 +56,10 @@ public class CererePrietenieService {
             throw new IllegalArgumentException("A pending request already exists "+"between these users.");
         }
         CererePrietenie request=new CererePrietenie(null, fromId, toId, FriendRequestStatus.PENDING, LocalDateTime.now());
-        return requests.save(request);
+        CererePrietenie savedRequest=requests.save(request);
+        notifyObservers(new FriendRequestEvent(FriendRequestEventType.CREATED,
+        savedRequest));
+        return savedRequest;
     }
     /**
      * Returns the requests received by a user.
@@ -92,5 +97,13 @@ public class CererePrietenieService {
             throw new IllegalArgumentException("Invalid response status.");
         }
         requests.resolvedRequest(requestId,currentUserId,status);
+        CererePrietenie updatedRequest=new CererePrietenie(request.getId(),
+                request.getFrom(),request.getTo(),
+                status,request.getDate());
+        FriendRequestEventType eventType = status == FriendRequestStatus.APPROVED
+                        ? FriendRequestEventType.APPROVED : FriendRequestEventType.REJECTED;
+        notifyObservers(new FriendRequestEvent(eventType,
+                updatedRequest
+        ));
     }
 }

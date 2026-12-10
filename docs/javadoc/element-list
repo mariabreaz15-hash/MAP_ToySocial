@@ -8,5 +8,6 @@ repository
 service
 ui
 util.paging
+utils.events
 utils.observer
 validation

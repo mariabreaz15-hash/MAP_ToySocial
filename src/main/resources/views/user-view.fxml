@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.UserController"
+            prefWidth="1100"
+            prefHeight="700">
+    <padding>
+        <Insets top="15" bottom="15"
+                left="15" right="15"/>
+    </padding>
+    <top>
+        <Label fx:id="currentUserLabel"
+               style="-fx-font-size: 24px;"/>
+    </top>
+    <center>
+        <SplitPane dividerPositions="0.35">
+            <VBox spacing="10">
+                <Label text="Friends"
+                       style="-fx-font-size: 18px;"/>
+                <Label fx:id="unreadMessagesLabel"
+                       text="Conversatii necitite (0)"
+                       style="-fx-font-weight: bold; -fx-text-fill: #2563eb;"/>
+                <ListView fx:id="friendsList"
+                          VBox.vgrow="ALWAYS"/>
+                <HBox spacing="10"
+                      alignment="CENTER">
+                    <Button fx:id="previousButton"
+                            text="Previous"
+                            onAction="#handlePrevious"/>
+                    <Label fx:id="pageLabel"/>
+                    <Button fx:id="nextButton"
+                            text="Next"
+                            onAction="#handleNext"/>
+                </HBox>
+                <Separator/>
+                <Label fx:id="requestsLabel"
+                       text="Cereri noi (0)"
+                       style="-fx-font-size: 18px;"/>
+                <ListView fx:id="requestsList"
+                          VBox.vgrow="ALWAYS"/>
+                <HBox spacing="10">
+                    <Button text="Approve"
+                            onAction="#handleApprove"/>
+                    <Button text="Reject"
+                            onAction="#handleReject"/>
+                </HBox>
+                <Button text="Send friend request"
+                        onAction="#handleSendRequest"/>
+                <Button text="Reports"
+                        onAction="#handleReports"/>
+            </VBox>
+            <VBox spacing="10">
+                <Label fx:id="chatLabel"
+                       text="Select a friend"
+                       style="-fx-font-size: 18px;"/>
+                <ListView fx:id="chatList"
+                          VBox.vgrow="ALWAYS"/>
+                <Label fx:id="replyLabel"/>
+                <Label fx:id="recipientsLabel"/>
+                <TextArea fx:id="messageField"
+                          promptText="Write a message..."
+                          prefRowCount="3"
+                          wrapText="true"/>
+                <HBox spacing="10">
+                    <Button text="Recipients"
+                            onAction="#handleRecipients"/>
+                    <Button text="Reply"
+                            onAction="#handleReply"/>
+                    <Button text="Cancel reply"
+                            onAction="#handleCancelReply"/>
+                    <Button text="Send"
+                            onAction="#handleSend"/>
+                </HBox>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>

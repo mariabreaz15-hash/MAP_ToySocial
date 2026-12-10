@@ -20,7 +20,7 @@ public final class MessageAlert {
      * Configures the owner and modality of an alert.
      */
     private static void configureAlert(Alert alert) {
-        if (owner != null) {
+        if (owner != null && owner.getScene()!=null) {
             alert.initOwner(owner);
             alert.initModality(Modality.WINDOW_MODAL);
         }

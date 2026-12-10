@@ -148,4 +148,22 @@ public class RepositoryFactory {
         }
         return new CererePrietenieDbRepository(getRequiredProperty("db.url"),getRequiredProperty("db.user"),properties.getProperty("db.password",""));
     }
+    /**
+     * Creates the authentication repository.
+     */
+    public AuthenticationRepository createAuthenticationRepository(){
+        if(!isDatabaseMode()){
+            throw new IllegalStateException("Authentication requires DATABASE mode.");
+        }
+        return new AuthenticationDbRepository(getRequiredProperty("db.url"),getRequiredProperty("db.user"),properties.getProperty("db.password",""));
+    }
+    /**
+     * Creates the message repository.
+     */
+    public MessageRepository createMessageRepository(){
+        if(!isDatabaseMode()){
+            throw new IllegalStateException("Messages required DATABASE mode.");
+        }
+        return new MessageDbRepository(getRequiredProperty("db.url"),getRequiredProperty("db.user"),properties.getProperty("db.password",""));
+    }
 }
